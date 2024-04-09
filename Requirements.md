@@ -1,0 +1,35 @@
+  
+This article lists the most necessary software and hardware requirements that need to be met.  
+Status: 09.04.2024  
+## Software
+### Release
+- The "base" branch must always be executable.
+- When milestones are reached, a release must be created.
+- An up-to-date user guide must be available for each release.
+- An updated rough software architecture must be available for each release.
+### Feature development
+- New features to be developed can be created via issues and are tracked via the Projects->KanBan board.
+- Features are developed in separate branches.
+- Newly developed features are merged into the "base" branch via a pull request. At least one Reviewer is required.
+### Documention
+- The functionality of each code function must be documented with at least one short sentence directly in the code.
+- Tool: tbd
+### Coding Guidlines
+- tbd
+  
+## Hardware
+### Emergency Button
+- The emergency stop switch must be quickly accessible.
+- The emergency stop switch must switch off all actuators on the hardware side.
+- The emergency stop circuit must be implemented as normally closed.
+### Gamepad
+- The Xbox gamepad is to be used as a manual input device.
+- The assignment of the buttons must be documented to exclude duplicate use.
+- The gamepad must be able to connect to b.ob automatically.
+- Various driving modes can be started and stopped via the gamepad.
+- A software emergency stop is to be triggered via the Xbox gamepad, which switches off the actuators on the software side.
+- It must be possible to shut down the connected controller via the gamepad.
+### Battery
+- The battery must not be short-circuited under any circumstances.
+- The battery voltage per cell must be greater than 3.3V and smaller than 4.2V.
+- The Battery should not be stored on 4.2V (100%) over a longer period, for better battery health.
