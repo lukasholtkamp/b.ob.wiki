@@ -9,8 +9,10 @@ and look for the name "TP-LINK TECHNOLOGIES CO.,LTD.".
 You can filter the results by using this name with grep <br />
 `sudo arp-scan -l | grep "TP-LINK TECHNOLOGIES CO.,LTD."`
 
-however other devices may be using this TP-Link also. Hence we used the MAC address instead.<br />
-`sudo arp-scan -l | grep "c0:4a:00:10:da:69" | awk '{print $1}'`
+However other devices may be using this TP-Link also. Hence we used the MAC address instead.<br />
+`sudo arp-scan -l | grep "<YOUR-MAC-ADDRESS>" | awk '{print $1}'`
+
+Note: The MAC address be in the second column of the `sudo arp-scan -l` output.
 
 ## Connecting to Rpi via SSH
 Once the IP is found you can type in <br />
