@@ -3,7 +3,7 @@ Go to the driver library folder </br>
 ```
 cd b.ob/src/motor_driver_library
 ```
-Run </br>
+Then run </br>
 ```
 bash compile.sh
 ```
