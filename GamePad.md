@@ -1,7 +1,7 @@
 ## Compiling script
 Go to the encoder library folder </br>
 ```
-cd b.ob/src/joy_linux
+cd ~/b.ob/src/joy_linux
 ```
 Then run </br>
 ```
