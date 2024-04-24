@@ -9,7 +9,6 @@ bash run.sh
 ```
 ## Running the Motor Driver test
 Stay in the library folder </br>
-```
 Then run: 
 ```
 ros2 run joy_linux 
