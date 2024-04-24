@@ -1,7 +1,7 @@
 ## Compiling script
 Go to the encoder library folder </br>
 ```
-cd b.ob/src/motor_encoder_library
+cd ~/b.ob/src/motor_encoder_library
 ```
 Then run </br>
 ```
