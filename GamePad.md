@@ -7,9 +7,14 @@ Then run </br>
 ```
 bash run.sh
 ```
-## Running the Motor Driver test
+## Running the Joy Node:
 Stay in the library folder </br>
-Then run: 
+
+Then run: </br> 
 ```
-ros2 run joy_linux 
+ros2 run joy_linux joy_linux_node
+```
+Then run: </br>
+```
+ros2 run joy_linux sub_node
 ```
