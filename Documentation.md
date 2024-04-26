@@ -73,6 +73,33 @@ ros2 run joy_linux sub_node
 - The battery voltage per cell must be greater than 3.3V and smaller than 4.2V.
 - The Battery should not be stored on 4.2V (100%) over a longer period, for better battery health.
 
+
+## Wheel
+
+### Wheel Driver
+
+
+### Wheel Encoder & Alarm
+
+## Compiling script
+Go to the encoder library folder </br>
+```
+cd ~/b.ob/src/motor_encoder_library
+```
+Then run </br>
+```
+bash compile.sh
+```
+## Running the Motor Driver test
+Go to the build encoder library folder </br>
+```
+cd ~/b.ob/src/motor_encoder_library/build
+```
+Then run: 
+```
+sudo ./motor_encoder_test
+```
+
 Good examples:
 * [lidarbot](https://github.com/TheNoobInventor/lidarbot/tree/main)
 * [articulatedrobotics](https://articulatedrobotics.xyz/)
