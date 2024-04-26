@@ -38,13 +38,36 @@ Status: 09.04.2024
 - The emergency stop switch must be quickly accessible.
 - The emergency stop switch must switch off all actuators on the hardware side.
 - The emergency stop circuit must be implemented as normally closed.
-### Gamepad
+
+## Gamepad
 - The Xbox gamepad is to be used as a manual input device.
 - The assignment of the buttons must be documented to exclude duplicate use.
 - The gamepad must be able to connect to b.ob automatically.
 - Various driving modes can be started and stopped via the gamepad.
 - A software emergency stop is to be triggered via the Xbox gamepad, which switches off the actuators on the software side.
 - It must be possible to shut down the connected controller via the gamepad.
+
+## Compiling script
+Go to the encoder library folder </br>
+```
+cd ~/b.ob/src/joy_linux
+```
+Then run </br>
+```
+bash run.sh
+```
+## Running the Joy Node:
+Stay in the library folder </br>
+
+Then run: </br> 
+```
+ros2 run joy_linux joy_linux_node
+```
+Then run: </br>
+```
+ros2 run joy_linux sub_node
+```
+
 ### Battery
 - The battery must not be short-circuited under any circumstances.
 - The battery voltage per cell must be greater than 3.3V and smaller than 4.2V.
