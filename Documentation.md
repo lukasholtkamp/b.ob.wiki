@@ -34,7 +34,7 @@ Status: 09.04.2024
 - tbd
   
 # Hardware
-### Emergency Button
+## Emergency Button
 - The emergency stop switch must be quickly accessible.
 - The emergency stop switch must switch off all actuators on the hardware side.
 - The emergency stop circuit must be implemented as normally closed.
@@ -47,7 +47,7 @@ Status: 09.04.2024
 - A software emergency stop is to be triggered via the Xbox gamepad, which switches off the actuators on the software side.
 - It must be possible to shut down the connected controller via the gamepad.
 
-## Compiling script
+### Compiling script
 Go to the encoder library folder </br>
 ```
 cd ~/b.ob/src/joy_linux
@@ -56,7 +56,7 @@ Then run </br>
 ```
 bash run.sh
 ```
-## Running the Joy Node:
+### Running the Joy Node:
 Stay in the library folder </br>
 
 Then run: </br> 
@@ -68,7 +68,7 @@ Then run: </br>
 ros2 run joy_linux sub_node
 ```
 
-### Battery
+## Battery
 - The battery must not be short-circuited under any circumstances.
 - The battery voltage per cell must be greater than 3.3V and smaller than 4.2V.
 - The Battery should not be stored on 4.2V (100%) over a longer period, for better battery health.
