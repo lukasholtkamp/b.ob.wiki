@@ -17,7 +17,7 @@
   
 This article lists the most necessary software and hardware requirements that need to be met.  
 Status: 09.04.2024  
-## Software
+# Software
 ### Release
 - The "base" branch must always be executable.
 - When milestones are reached, a release must be created.
@@ -33,7 +33,7 @@ Status: 09.04.2024
 ### Coding Guidlines
 - tbd
   
-## Hardware
+# Hardware
 ### Emergency Button
 - The emergency stop switch must be quickly accessible.
 - The emergency stop switch must switch off all actuators on the hardware side.
