@@ -34,6 +34,8 @@ Status: 09.04.2024
 - tbd
   
 # Hardware
+## Raspberry Pi
+
 ## Emergency Button
 - The emergency stop switch must be quickly accessible.
 - The emergency stop switch must switch off all actuators on the hardware side.
