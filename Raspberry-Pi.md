@@ -28,6 +28,6 @@ ssh ubuntu@<YOUR-IP-ADDRESS>
 
 or <br />
 ```
-ssh ubuntu@$(sudo arp-scan -l | grep "c0:4a:00:10:da:69" | awk '{print $1}')
+ssh ubuntu@$(sudo arp-scan -l | grep "<YOUR-MAC-ADDRESS>" | awk '{print $1}')
 ```
 
