@@ -81,7 +81,7 @@ ros2 run joy_linux sub_node
 
 ### Wheel Encoder & Alarm
 
-## Compiling script
+#### Compiling script
 Go to the encoder library folder </br>
 ```
 cd ~/b.ob/src/motor_encoder_library
@@ -90,7 +90,7 @@ Then run </br>
 ```
 bash compile.sh
 ```
-## Running the Motor Driver test
+#### Running the Motor Driver test
 Go to the build encoder library folder </br>
 ```
 cd ~/b.ob/src/motor_encoder_library/build
