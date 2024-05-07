@@ -1,3 +1,3 @@
 # Guidlines
 * Use logical variablenames
- * Use _ for seperating words
+  * Use _ for seperating words
