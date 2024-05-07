@@ -17,10 +17,28 @@
 
 # Formatter
 
-We are using the formatting program Prettier for VS Code. It is available in the Extensions of VS Code. The following steps guides you threw the Installation and setting for the automatically format on save.
+We are using several formatting programs for the different languages. All of them are available in the Extensions of VS Code. The following steps guides you threw the Installation for each of them and the Setting for the automatically format on save.
 
+## C++
+* Open VS Code and go to the Extensions
+* Search for 
+```
+C/C++
+```
+* Choose the first one in the List and click install
+
+## Python
+* Open VS Code and go to the Extensions
+* Search for 
+```
+Black Formatter
+```
+* Choose the first one in the List and click install
+
+## Yaml and all other Languages
 * Open VS Code and go to the Extensions
 * Search for 
 ```
 Prettier - Code formatter
 ```
+* Choose the first one in the List and click install
