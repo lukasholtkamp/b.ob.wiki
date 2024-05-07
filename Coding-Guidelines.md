@@ -26,18 +26,12 @@ We are using several formatting programs for the different languages. All of the
 
 ## Python
 * Open VS Code and go to the Extensions
-* Search for 
-```
-Black Formatter
-```
+* Search for `Black Formatter` 
 * Choose the first one in the List and click install
 
 ## Yaml and all other Languages
 * Open VS Code and go to the Extensions
-* Search for 
-```
-Prettier - Code formatter
-```
+* Search for `Prettier - Code formatter` 
 * Choose the first one in the List and click install
 
 ## Setting for Format on Save
