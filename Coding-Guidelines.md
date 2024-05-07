@@ -38,4 +38,4 @@ We are using several formatting programs for the different languages. All of the
 * Open the Settings by pressing `Ctrl + ,`
 * Search for `Editor: Format on Save`
   * Make sure that the option is checked
-* Now, when you installed all formatter, the code will be formatting automatically when you save the file 
+* Now, when you installed all formatter, each code will be formatting automatically when you save the file 
