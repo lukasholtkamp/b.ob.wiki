@@ -21,10 +21,7 @@ We are using several formatting programs for the different languages. All of the
 
 ## C++
 * Open VS Code and go to the Extensions
-* Search for 
-```
-C/C++
-```
+* Search for `C/C++`
 * Choose the first one in the List and click install
 
 ## Python
@@ -42,3 +39,9 @@ Black Formatter
 Prettier - Code formatter
 ```
 * Choose the first one in the List and click install
+
+## Setting for Format on Save
+* Open the Settings by pressing `Ctrl + ,`
+* Search for `Editor: Format on Save`
+  * Make sure that the option is checked
+* Now, when you installed all formatter, the code will be formatting automatically when you save the file 
