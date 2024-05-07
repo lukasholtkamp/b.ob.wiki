@@ -20,4 +20,4 @@
 We are using the formatting program Prettier for VS Code. It is available in the Extensions of VS Code. The following steps guides you threw the Installation and setting for the automatically format on save.
 
 * Open VS Code and go to the Extensions
-* Search for `Prettier - Code formatter`
+* Search for ```Prettier - Code formatter```
