@@ -3,6 +3,7 @@
 * Write a good function description at the top
 
 * Structure the Code in a logical flow
+  * Not too many blank lines
 
 * Use logical variable names
   * Use _ for separating words
@@ -14,8 +15,6 @@
 * Avoid long functions
   * Keep it as simple as possible
   * Using acronyms for too long words is ok
-
-* Avoid too many blank lines
 
 # Formatter
 
