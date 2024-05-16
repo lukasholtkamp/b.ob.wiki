@@ -2,13 +2,13 @@
 * Connect Battery 
 * Start up Controller over the XBox Button
 * Wait a short Time
-* Press Button for Basic Driving
+* Press Button X for Basic Driving
 * Steering:
   * RT --> Forward
   * LT --> Reverse
   * Left Thumbstick --> Turning
-* Press Button to leave Drive Mode
-* Press Button to shutdown the Pi
+* Press Button B to leave Drive Mode
+* Press Menu Button to shutdown the Pi
 
 # User Documentation
 * User manual
