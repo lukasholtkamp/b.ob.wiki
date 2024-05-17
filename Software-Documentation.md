@@ -5,10 +5,6 @@
 * Source Code Documentation
   * Comments in code which should be readable and comprehensible
 
-* Hardware Documentation
-  * Diagrams/Pictures of circuits
-  * Explanation of which hardware is being used and links to documentation
-
 * Feature guides
   * Description on how to run a given feature on the robot
   * Test script which shows feature working
