@@ -28,6 +28,7 @@ Status: 09.04.2024
 - Tool: tbd
 ### Coding Guidlines
 - tbd
+### Folder structure
   
 # Hardware
 ## Raspberry Pi
