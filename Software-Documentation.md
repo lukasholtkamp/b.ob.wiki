@@ -11,7 +11,7 @@
   * For complex feature, flow diagrams and other diagrams should be used to break the problem down
 
   
-This article lists the most necessary software and hardware requirements that need to be met.  
+This article lists the most necessary software that need to be met.  
 Status: 09.04.2024  
 # Software
 ### Release
