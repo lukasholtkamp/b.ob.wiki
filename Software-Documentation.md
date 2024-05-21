@@ -33,6 +33,7 @@ Status: 09.04.2024
 * bob_bringup: Contains launch files to call the needed nodes to run bob and configuration files to change driving behaviour.
 * bob_description: Contains the URDF description files for bob and ros2 control.
 * bob_teleop: Contains configuration and launch files used to enable joystick control of bob.
+
 Note: [Folder structure reference](https://automaticaddison.com/naming-and-organizing-packages-in-large-ros-2-projects/)
 
   
