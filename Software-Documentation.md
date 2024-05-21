@@ -67,8 +67,41 @@ or <br />
 ```
 ssh ubuntu@$(sudo arp-scan -l | grep "<YOUR-MAC-ADDRESS>" | awk '{print $1}')
 ```
+### Remove password for sudo commands
+
 
 ### Autorun the script
+Create a bash script called start_up.sh
+```
+nano start_up.sh
+```
+copy and paste the following
+```
+#!/bin/bash
+
+sudo killall pigpiod
+sudo pigpiod
+
+source /opt/ros/humble/setup.bash
+
+cd b.ob
+
+colcon build --merge-install --allow-overriding teleop_twist_joy
+
+source install/setup.bash
+
+ros2 launch bob_bringup diffbot.launch.py
+```
+Once creating the bash script, make it executable,
+```
+chmod -R 777 start_up.sh
+```
+Go to the startup application preferences on the Rpi.
+Add a new start up program called start_up with the command
+```
+gnome-terminal -- .start_up.sh
+```
+
 
 ## Emergency Button
 - The emergency stop switch must be quickly accessible.
