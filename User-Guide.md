@@ -1,7 +1,7 @@
 # Quick Start guide
 * Connect Battery to motor drivers and connect the Raspberry pi to a monitor via HDMI.
 * Wait until the open terminal shows the "Turn on Xbox controller".
-* Start up Controller by pressing the big XBox Button in the center of the controller (button must light up continuously)
+* Start up the controller by pressing the guide button in the center of the controller as shown in the diagram  (button must light up continuously)
 * Press Button X for Basic Driving (This should be displayed on the screen also).
 * Unplug the monitor from the Raspbery pi and place in an open area for safe driving. 
 
