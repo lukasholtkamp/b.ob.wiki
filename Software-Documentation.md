@@ -25,10 +25,13 @@ Status: 09.04.2024
 - Newly developed features are merged into the "base" branch via a pull request. At least one Reviewer is required.
 ### Documention
 - The functionality of each code function must be documented with at least one short sentence directly in the code.
-- Tool: tbd
-### Coding Guidlines
-- tbd
+- Tool: Doxygen
+### Coding Guidelines
+- [Guidelines](https://github.com/lukasholtkamp/b.ob/wiki/Coding-Guidelines)
 ### Folder structure
+- [Folder structure](https://automaticaddison.com/naming-and-organizing-packages-in-large-ros-2-projects/)
+
+
   
 # Hardware
 ## Raspberry Pi
