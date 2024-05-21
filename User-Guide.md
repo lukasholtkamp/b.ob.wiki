@@ -1,6 +1,6 @@
 # Quick Start guide
 * Connect Battery 
-* Start up Controller over the XBox Button
+* Start up Controller over the XBox Button (button must light up continuously)
 * Wait a short Time
 * Press Button X for Basic Driving
 * Steering:
