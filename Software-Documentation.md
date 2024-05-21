@@ -77,7 +77,7 @@ at the end of the script, add line
 ```
 <username> ALL=(ALL) NOPASSWD: ALL
 ```
-
+save and close.
 
 ### Autorun the script
 Create a bash script called start_up.sh
