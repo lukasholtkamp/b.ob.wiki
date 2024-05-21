@@ -125,26 +125,7 @@ gnome-terminal -- .start_up.sh
 - A software emergency stop is to be triggered via the Xbox gamepad, which switches off the actuators on the software side.
 - It must be possible to shut down the connected controller via the gamepad.
 
-### Compiling script
-Go to the encoder library folder </br>
-```
-cd ~/b.ob/src/joy_linux
-```
-Then run </br>
-```
-bash run.sh
-```
 ### Running the Joy Node:
-Stay in the library folder </br>
-
-Then run: </br> 
-```
-ros2 run joy_linux joy_linux_node
-```
-Then run: </br>
-```
-ros2 run joy_linux sub_node
-```
 
 ## Battery
 - The battery must not be short-circuited under any circumstances.
@@ -155,45 +136,13 @@ ros2 run joy_linux sub_node
 ## Wheel
 
 ### Wheel Driver
-#### Compiling script
-Go to the driver library folder </br>
-```
-cd ~/b.ob/src/motor_driver_library
-```
-Then run </br>
-```
-bash compile.sh
-```
+
 #### Running the Motor Driver test
-Go to the build driver library folder </br>
-```
-cd ~/b.ob/src/motor_driver_library/build
-```
-Then run: 
-```
-sudo ./motor_driver_test
-```
+
 
 ### Wheel Encoder & Alarm
-
-#### Compiling script
-Go to the encoder library folder </br>
-```
-cd ~/b.ob/src/motor_encoder_library
-```
-Then run </br>
-```
-bash compile.sh
-```
 #### Running the Motor Driver test
-Go to the build encoder library folder </br>
-```
-cd ~/b.ob/src/motor_encoder_library/build
-```
-Then run: 
-```
-sudo ./motor_encoder_test
-```
+
 
 Good examples:
 * [lidarbot](https://github.com/TheNoobInventor/lidarbot/tree/main)
