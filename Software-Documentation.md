@@ -68,6 +68,15 @@ or <br />
 ssh ubuntu@$(sudo arp-scan -l | grep "<YOUR-MAC-ADDRESS>" | awk '{print $1}')
 ```
 ### Remove password for sudo commands
+To have a script that runs automatically with no input, we need to remove the password for sudo commands.
+First, open visudo.
+```
+sudo visudo
+```
+at the end of the script, add line
+```
+<username> ALL=(ALL) NOPASSWD: ALL
+```
 
 
 ### Autorun the script
