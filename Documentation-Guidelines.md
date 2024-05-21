@@ -1,3 +1,26 @@
+# Software
+### Release
+- The "base" branch must always be executable.
+- When milestones are reached, a release must be created.
+- An up-to-date user guide must be available for each release.
+- An updated rough software architecture must be available for each release.
+### Feature development
+- New features to be developed can be created via issues and are tracked via the Projects->KanBan board.
+- Features are developed in separate branches.
+- Newly developed features are merged into the "base" branch via a pull request. At least one Reviewer is required.
+### Documention
+- The functionality of each code function must be documented with at least one short sentence directly in the code.
+- Tool: Doxygen
+### Coding Guidelines
+- [Guidelines](https://github.com/lukasholtkamp/b.ob/wiki/Coding-Guidelines)
+### Folder structure
+* bob_base: Contains the ROS2 control hardware components for Bob. This can be thought of as a function which takes in command velocities and outputs this to the motor drivers.
+* bob_bringup: Contains launch files to call the needed nodes to run bob and configuration files to change driving behaviour.
+* bob_description: Contains the URDF description files for bob and ros2 control.
+* bob_teleop: Contains configuration and launch files used to enable joystick control of bob.
+
+Note: [Folder structure reference](https://automaticaddison.com/naming-and-organizing-packages-in-large-ros-2-projects/)
+
 # Coding Guidelines
 
 * Write a good function description at the top
