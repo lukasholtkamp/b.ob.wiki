@@ -68,7 +68,7 @@ or <br />
 ssh ubuntu@$(sudo arp-scan -l | grep "<YOUR-MAC-ADDRESS>" | awk '{print $1}')
 ```
 
-
+### Autorun the script
 
 ## Emergency Button
 - The emergency stop switch must be quickly accessible.
