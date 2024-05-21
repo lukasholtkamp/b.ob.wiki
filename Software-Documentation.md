@@ -29,11 +29,11 @@ Status: 09.04.2024
 ### Coding Guidelines
 - [Guidelines](https://github.com/lukasholtkamp/b.ob/wiki/Coding-Guidelines)
 ### Folder structure
-- [Folder structure](https://automaticaddison.com/naming-and-organizing-packages-in-large-ros-2-projects/)
 * bob_base: Contains the ROS2 control hardware components for Bob. This can be thought of as a function which takes in command velocities and outputs this to the motor drivers.
 * bob_bringup: Contains launch files to call the needed nodes to run bob and configuration files to change driving behaviour.
 * bob_description: Contains the URDF description files for bob and ros2 control.
 * bob_teleop: Contains configuration and launch files used to enable joystick control of bob.
+Note: [Folder structure reference](https://automaticaddison.com/naming-and-organizing-packages-in-large-ros-2-projects/)
 
   
 # Hardware
