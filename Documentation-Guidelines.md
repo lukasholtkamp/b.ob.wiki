@@ -1,4 +1,4 @@
-# Guidelines
+# Coding Guidelines
 
 * Write a good function description at the top
 
@@ -16,7 +16,7 @@
   * Keep it as simple as possible
   * Using acronyms for too long words is ok
 
-# Formatter
+# Formatting
 
 We are using several formatting programs for the different languages. All of them are available in the Extensions of VS Code. The following steps guides you threw the Installation for each of them and the Setting for the automatically format on save.
 
