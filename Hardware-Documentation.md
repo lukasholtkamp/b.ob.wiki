@@ -1,4 +1,4 @@
-This article lists the most necessary hardware requirements that need to be met.  
+This article lists the diagrams and tables needed for wiring up bob.  
 Status: 09.04.2024 
 
 # Wiring Diagram
