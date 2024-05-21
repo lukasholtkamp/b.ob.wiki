@@ -1,3 +1,6 @@
+This article lists the most necessary hardware and software requirements that need to be met.  
+Status: 09.04.2024 
+
 # Hardware
 
 The following components were used to build B.ob.
