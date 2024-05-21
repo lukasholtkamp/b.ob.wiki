@@ -3,7 +3,7 @@
 * Wait until the open terminal shows the "Turn on Xbox controller".
 * Start up Controller by pressing the big XBox Button in the center of the controller (button must light up continuously)
 * Press Button X for Basic Driving (This should be displayed on the screen also).
-* Unplug the monitor from the Raspbery pi and place on the floor for safe driving. 
+* Unplug the monitor from the Raspbery pi and place in an open area for safe driving. 
 
 * Steering:
 ![Diagram](https://github.com/lukasholtkamp/b.ob/assets/138714463/38bd3be8-b94b-432c-b7cb-f6677a8d4dc2)
