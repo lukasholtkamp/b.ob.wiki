@@ -10,6 +10,8 @@
 * Press Button B to leave Drive Mode
 * Press Menu Button to shutdown the Pi
 
+# Configuration guides
+
 # User Documentation
 * User manual
   * Where users can go if they have issues or want explore advance features
