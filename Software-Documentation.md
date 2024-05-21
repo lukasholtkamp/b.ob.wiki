@@ -1,16 +1,4 @@
-# Developer Documentation
-* Software Design Description (SDD)
-  * Contains the software design and architecture
-
-* Source Code Documentation
-  * Comments in code which should be readable and comprehensible
-
-* Feature guides
-  * Description on how to run a given feature on the robot
-  * Test script which shows feature working
-  * For complex feature, flow diagrams and other diagrams should be used to break the problem down
-
-  
+ 
 This article lists the most necessary software that need to be met.  
 Status: 09.04.2024  
 # Software
