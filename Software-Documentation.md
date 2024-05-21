@@ -4,7 +4,20 @@ Status: 09.04.2024
 
 # RQT graph
 ![Screenshot from 2024-05-21 12-06-21](https://github.com/lukasholtkamp/b.ob/assets/138714463/49ea0fbf-66a7-4870-a73d-f380194bf6e3)
-
+* Joy Node:
+  * This publishes what buttons and axes are being pressed/moved.
+* Drive Selection Node
+  * This takes the buttons pressed and changes the driving mode accordingly.
+* Teleop Node:
+  * This takes the button presses and axes movements and converts them into command velocities.
+* Diffbot controller Node:
+  * This takes in the command velocities and does the calculations to find out what speed signals need to be sent to each motor.
+* Joint state broadcaster Node
+  * This reads all state interfaces (position and velocity) of each wheel.
+* Robot State Publisher Node:
+  * This takes in the state interfaces and sends this information along with a robot description to the control manager.
+* Control manager Node:
+  * This takes in the description of the robot and is able to outputs the position and velocity information.
 
 # Raspberry Pi
 ## Connecting to Raspberry Pi (Rpi)
