@@ -1,7 +1,11 @@
  
 This article lists the most necessary software that need to be met.  
 Status: 09.04.2024  
-  
+
+# RQT graph
+![Screenshot from 2024-05-21 12-06-21](https://github.com/lukasholtkamp/b.ob/assets/138714463/49ea0fbf-66a7-4870-a73d-f380194bf6e3)
+
+
 # Raspberry Pi
 ## Connecting to Raspberry Pi (Rpi)
 
