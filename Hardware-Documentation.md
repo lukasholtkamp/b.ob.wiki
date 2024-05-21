@@ -47,5 +47,4 @@ For the detailed circuit diagram, click the link below:<br>
 | *Raspberry Pi 4 Pinout* |
 
 
-# Motor Driver
 
