@@ -2,11 +2,10 @@
 This article lists the most necessary software that need to be met.  
 Status: 09.04.2024  
   
-# Hardware
-## Raspberry Pi
-### Connecting to Raspberry Pi (Rpi)
+# Raspberry Pi
+## Connecting to Raspberry Pi (Rpi)
 
-#### Finding IP Address
+### Finding IP Address
 To connect to Rpi via ssh, you need the IP address. You can run the following code in a terminal <br />
 ```
 sudo arp-scan -l
@@ -26,7 +25,7 @@ sudo arp-scan -l | grep "<YOUR-MAC-ADDRESS>" | awk '{print $1}'
 
 Note: The MAC address be in the second column of the `sudo arp-scan -l` output.
 
-#### Connecting to Rpi via SSH
+### Connecting to Rpi via SSH
 Once the IP is found you can type in <br />
 ```
 ssh ubuntu@<YOUR-IP-ADDRESS>
@@ -36,7 +35,7 @@ or <br />
 ```
 ssh ubuntu@$(sudo arp-scan -l | grep "<YOUR-MAC-ADDRESS>" | awk '{print $1}')
 ```
-### Remove password for sudo commands
+## Remove password for sudo commands
 To have a script that runs automatically with no input, we need to remove the password for sudo commands.
 First, open visudo.
 ```
@@ -48,7 +47,7 @@ at the end of the script, add line
 ```
 save and close.
 
-### Autorun the script
+## Autorun the script
 Create a bash script called start_up.sh
 ```
 nano start_up.sh
@@ -81,12 +80,12 @@ gnome-terminal -- .start_up.sh
 ```
 
 
-## Emergency Button
+# Emergency Button
 - The emergency stop switch must be quickly accessible.
 - The emergency stop switch must switch off all actuators on the hardware side.
 - The emergency stop circuit must be implemented as normally closed.
 
-## Gamepad
+# Gamepad
 - The Xbox gamepad is to be used as a manual input device.
 - The assignment of the buttons must be documented to exclude duplicate use.
 - The gamepad must be able to connect to b.ob automatically.
@@ -94,23 +93,23 @@ gnome-terminal -- .start_up.sh
 - A software emergency stop is to be triggered via the Xbox gamepad, which switches off the actuators on the software side.
 - It must be possible to shut down the connected controller via the gamepad.
 
-### Running the Joy Node:
+## Running the Joy Node:
 
-## Battery
+# Battery
 - The battery must not be short-circuited under any circumstances.
 - The battery voltage per cell must be greater than 3.3V and smaller than 4.2V.
 - The Battery should not be stored on 4.2V (100%) over a longer period, for better battery health.
 
 
-## Wheel
+# Wheel
 
-### Wheel Driver
+## Wheel Driver
 
-#### Running the Motor Driver test
+### Running the Motor Driver test
 
 
-### Wheel Encoder & Alarm
-#### Running the Motor Driver test
+## Wheel Encoder & Alarm
+### Running the Motor Driver test
 
 
 Good examples:
