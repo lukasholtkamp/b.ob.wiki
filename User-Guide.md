@@ -10,7 +10,9 @@
 * Press Button B to leave Drive Mode
 * Press Menu Button to shutdown the Pi
 
-# Configuration guides
+# Configuration guide
+## Teleoperation configuration
+## Controller limits configuration
 
 # User Documentation
 * User manual
