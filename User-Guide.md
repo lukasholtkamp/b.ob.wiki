@@ -29,14 +29,10 @@ Source: [https://gist.github.com/palmerj/586375bcc5bc83ccdaf00c6f5f863e86](https
   - Joystick axis to use for linear movement control.
     - `axis_linear.x` (int, default: 5)
       - For B.ob, this is the "RT" button, which is number 4, used for forward movement.
-    - `axis_linear.y` (int, default: -1)
-    - `axis_linear.z` (int, default: -1)
 
 - **`scale_linear.<axis>`**
   - Scale to apply to the joystick linear axis for regular-speed movement.
     - `scale_linear.x` (double, default: 0.5)
-    - `scale_linear.y` (double, default: 0.0)
-    - `scale_linear.z` (double, default: 0.0)
 
 - **`axis_linear_reverse.<axis>`**
   - Joystick axis to use for linear movement control for backward movement.
@@ -51,14 +47,10 @@ Source: [https://gist.github.com/palmerj/586375bcc5bc83ccdaf00c6f5f863e86](https
   - Joystick axis to use for angular movement control.
     - `axis_angular.yaw` (int, default: 2)
       - For B.ob, this is the "LSB" left joystick, which is number 0.
-    - `axis_angular.pitch` (int, default: -1)
-    - `axis_angular.roll` (int, default: -1)
 
 - **`scale_angular.<axis>`**
   - Scale to apply to the joystick angular axis.
     - `scale_angular.yaw` (double, default: 0.5)
-    - `scale_angular.pitch` (double, default: 0.0)
-    - `scale_angular.roll` (double, default: 0.0)
 
 ## Controller Limits Configuration
 ### Parameters
