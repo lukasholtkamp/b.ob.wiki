@@ -17,7 +17,7 @@ Status: 09.04.2024
 * Robot State Publisher Node:
   * This takes in the state interfaces and sends this information along with a robot description to the control manager.
 * Control manager Node:
-  * This takes in the description of the robot and is able to outputs the position and velocity information.
+  * This takes in the description of the robot and is able to output the position and velocity information.
 
 # Raspberry Pi
 ## Connecting to Raspberry Pi (Rpi)
