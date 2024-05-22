@@ -1,19 +1,20 @@
 # Quick Start guide
-* Connect the Raspberry pi to a monitor via HDMI.
-* Connect Battery to motor drivers.
-* Wait until the open terminal on the monitor shows the "Turn on Xbox controller".
-* Start up the controller by pressing the guide button in the center of the controller as shown in the diagram  (button must light up continuously)
-* Press Button X for Basic Driving (This should be displayed on the screen also).
-* Unplug the monitor from the Raspbery pi and place in an open area for safe driving. 
+* Note: Ensure you have Bob wheels suspended in the air when doing the first 5 steps
+1. Connect the Raspberry pi to a monitor via HDMI.
+2. Connect Battery to motor drivers.
+3. Wait until the open terminal on the monitor shows the "Turn on Xbox controller".
+4. Start up the controller by pressing the guide button in the center of the controller as shown in the diagram  (button must light up continuously)
+5. Press Button X for Basic Driving (This should be displayed on the screen also).
+6. Unplug the monitor from the Raspberry pi and place in an open area for safe driving. 
 
-* Steering:
+7. Steering:
   * RT --> Forward
   * LT --> Reverse
   * LSB --> Turning
 ![Diagram](https://github.com/lukasholtkamp/b.ob/assets/138714463/38bd3be8-b94b-432c-b7cb-f6677a8d4dc2)
 Source: [https://gist.github.com/palmerj/586375bcc5bc83ccdaf00c6f5f863e86](https://gist.github.com/palmerj/586375bcc5bc83ccdaf00c6f5f863e86)
 
-* Press Button B to shut the program down
+8. Press Button B to shut the program down
 
 # Configuration Guide
 ## Teleoperation Configuration
