@@ -110,6 +110,37 @@ gnome-terminal -- .start_up.sh
 - A software emergency stop is to be triggered via the Xbox gamepad, which switches off the actuators on the software side.
 - It must be possible to shut down the connected controller via the gamepad.
 
+## Connecting the Gamepad to the Pi
+When the Gamepad not connect automatically to the Robot, follow the following steps:
+* Open a Terminal on the Pi
+* Open the bluetooth settings
+```
+bluetoothctl
+```
+* Press the connecting button on the Gamepad (on the Back between LT and RT)
+* Start the Device scan on the Pi
+```
+scan on
+```
+* When the XBox Controller as a new Device appears 
+```
+[NEW] Device A5:B2:D3:A4:59:A8 Xbox Wireless Controller
+```
+  stop the scan
+```
+scan off
+```
+* Connect the Gamepad with the given MAC-Adress
+```
+connect YOUR_MAC_ADRESS
+```
+* Add the Gamepad now to the secure list of trusted devices
+```
+trust YOUR_MAC_ADRESS
+```
+* Now the Gamepad is fully connected and connects automatically at the next start
+* Leave the Bluetooth-Tool with Ctrl-D
+
 ## Running the Joy Node:
 
 # Battery
