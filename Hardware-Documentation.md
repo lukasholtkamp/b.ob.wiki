@@ -1,4 +1,4 @@
-This article lists the diagrams and tables needed for wiring up bob.  
+This article lists the diagrams and tables needed for wiring up bob.
 Status: 09.04.2024 
 
 # Wiring Diagram
@@ -27,6 +27,58 @@ For the detailed circuit diagram, click the link below:<br>
 | ![Rasberry-Pi-4_Pinout](https://github.com/lukasholtkamp/b.ob/assets/94400561/42cf8ead-288b-4bab-b721-64130baa1901) |
 |:--:|
 | *Raspberry Pi 4 Pinout* |
+
+# MOSFET Circuit Explanation
+
+## Circuit Description
+
+In this circuit, an n-channel MOSFET is used to control a direction signal sent to a motor driver. The MOSFET's gate is driven by a 3.3V GPIO pin, and the source is connected to a controller signal, which can be either 0V or 3.3V. A 10k Ohm resistor is connected between the gate and the source, and another 10k Ohm resistor is connected between the drain and a 5V power supply. The drain also connects to the motor driver's direction input.
+
+### Components
+- **MOSFET**: n-channel type
+- **Gate Resistor**: 10k Ohm (between gate and source)
+- **Drain Resistor**: 10k Ohm (between drain and 5V supply)
+- **GPIO Pin**: Provides 3.3V to the gate
+- **Controller Signal**: Provides 0V or 3.3V to the source
+- **Power Supply**: 5V connected to the drain through a resistor
+- **Motor Driver**: Receives the direction signal from the drain
+
+## Circuit Operation
+
+### Controller Signal is 3.3V
+- **Source Voltage (V_S)**: 3.3V
+- **Gate Voltage (V_G)**: 3.3V (from GPIO pin)
+- **Gate-Source Voltage (V_{GS})**: 
+  - The voltage difference between the gate and source is 0V (V_{GS} = V_G - V_S = 3.3V - 3.3V = 0V).
+  - Since V_{GS} = 0V, the MOSFET is in the cutoff region and is turned off.
+- **Drain Voltage**: 5V (from the 5V supply through the 10k Ohm resistor)
+- **Motor Driver Input**: Receives a high signal (5V)
+
+### Controller Signal is 0V
+- **Source Voltage (V_S)**: 0V
+- **Gate Voltage (V_G)**: 3.3V (from GPIO pin)
+- **Gate-Source Voltage (V_{GS})**: 
+  - The voltage difference between the gate and source is 3.3V (V_{GS} = V_G - V_S = 3.3V - 0V = 3.3V).
+  - Since V_{GS} = 3.3V, the MOSFET is in the saturation or linear region and is turned on.
+- **Drain Voltage**: Close to 0V (pulled down by the MOSFET)
+- **Motor Driver Input**: Receives a low signal (close to 0V)
+
+## Role of the Gate-Source Resistor
+The 10k Ohm resistor between the gate and source ensures stable operation by influencing the gate-source voltage relationship. It provides a discharge path for the gate capacitance when the source voltage drops, helping stabilize the gate voltage when the source voltage changes.
+
+## Summary
+- **Gate-Source Resistor**: Ensures stable switching by influencing V_{GS}.
+- **When Controller Signal is High (3.3V)**: 
+  - MOSFET is off, and the motor driver sees 5V (high signal).
+- **When Controller Signal is Low (0V)**:
+  - MOSFET is on, and the motor driver sees 0V (low signal).
+
+In this configuration, the MOSFET acts as a switch controlled by the controller signal, ensuring reliable control of the direction signal sent to the motor driver.
+
+Here is a simulation circuit: [Simulation Link](https://tinyurl.com/27yhb4qm).
+You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe the output voltage at M_LEFT - M_RIGHT_F/R.
+
+
 
 
 
