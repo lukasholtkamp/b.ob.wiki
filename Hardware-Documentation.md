@@ -6,7 +6,7 @@ Status: 09.04.2024
 ![B ob_Breadboard_WiringDiagram_V1](https://github.com/lukasholtkamp/b.ob/assets/94400561/1992ef49-7069-4cba-a9d4-47a28d43fee5)
 
 For the detailed circuit diagram, click the link below:<br>
-[B.ob_CircuitDiagram_V1.pdf](https://github.com/lukasholtkamp/b.ob/files/15348348/B.ob_CircuitDiagram_V1.pdf)
+[B.ob_CircuitDiagram_V1.pdf](https://github.com/user-attachments/files/15512771/B.ob_CircuitDiagram_V1.pdf)
 
 ### Circuit Signals
 
@@ -27,6 +27,7 @@ For the detailed circuit diagram, click the link below:<br>
 | ![Rasberry-Pi-4_Pinout](https://github.com/lukasholtkamp/b.ob/assets/94400561/42cf8ead-288b-4bab-b721-64130baa1901) |
 |:--:|
 | *Raspberry Pi 4 Pinout* |
+
 
 
 
