@@ -85,7 +85,7 @@ In this project, we use ROS2, specifically the Humble distribution.
 
 For a comprehensive understanding of ROS and how to install it, you can refer to this tutorial: [ROS Tutorial Playlist](https://www.youtube.com/playlist?list=PLC-SsBhVny0UA3xO-B0jZboxCbSrs-Sd0). This tutorial covers ROS concepts and installation procedures.
 
-Additionally, if you prefer learning ROS concepts in C++, you can watch this video playlist: [ROS Tutorial in C++](https://www.youtube.com/playlist?list=PLC-SsBhVny0UA3xO-B0jZboxCbSrs-Sd0).
+Additionally, if you prefer learning ROS concepts in C++, you can watch this video: [ROS Tutorial in C++](https://www.youtube.com/playlist?list=PLC-SsBhVny0UA3xO-B0jZboxCbSrs-Sd0).
 
 After understanding the basics, you can explore more tutorials on topics like turtlesim, services, and clients in the [ROS Documentation](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries.html).
 
