@@ -72,6 +72,35 @@ sudo apt-get update
 sudo apt-get install gitk
 ``` 
 
+## *VS Code
+
+#### Installing VS Code on Ubuntu
+
+To install Visual Studio Code on Ubuntu via the Ubuntu Software:
+
+1. Open the Ubuntu Software application from the applications menu.
+2. In the search bar, type "Visual Studio Code".
+3. Click on the "Visual Studio Code" entry from the search results.
+4. Click the "Install" button.
+5. Once the installation is complete, you can launch VS Code from the applications menu.
+
+#### Necessary Extensions
+
+To install extensions in VS Code:
+
+1. Open VS Code.
+2. Click on the Extensions icon in the Activity Bar on the side of the window or press `Ctrl+Shift+X`.
+3. In the Extensions view, type the name of the extension you want to install in the search bar.
+4. Click the "Install" button for the desired extension.
+
+You will find a list of the most important extensions [here](https://github.com/lukasholtkamp/b.ob/wiki/Documentation-Guidelines).
+
+In addition, you can download the following extensions:
+- C/C++ Extension Pack
+- Python Extension Pack
+- ROS Extension
+- Remote - SSH Extension
+
 ## *ROS
 
 [ROS (Robot Operating System)](https://www.ros.org/) is a framework that provides libraries and tools to help software developers create robot applications. It offers functionality such as hardware abstraction, device drivers, communication between processes, and package management. ROS is widely used in robotics research and industrial applications.
@@ -88,9 +117,6 @@ For a comprehensive understanding of ROS and how to install it, you can refer to
 Additionally, if you prefer learning ROS concepts in C++, you can watch this video: [ROS Tutorial in C++](https://www.youtube.com/playlist?list=PLC-SsBhVny0UA3xO-B0jZboxCbSrs-Sd0).
 
 After understanding the basics, you can explore more tutorials on topics like turtlesim, services, and clients in the [ROS Documentation](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries.html).
-
-
-
 
 
 ### Toolchain
