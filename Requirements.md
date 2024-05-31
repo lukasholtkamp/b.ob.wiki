@@ -15,4 +15,5 @@ The following components were used to build B.ob.
 | Xbox One Wireless Controller    |-|
 | TP-LINK 150Mbps High Gain Wireless USB Adapter     | [TP-LINK-TL-WN722N-WLAN-Stick-USB-2.0-150MBit-s_datasheet.pdf](https://github.com/lukasholtkamp/b.ob/files/15348115/TP-LINK-TL-WN722N-WLAN-Stick-USB-2.0-150MBit-s_datasheet.pdf)<br>[TP-LINK-TL-WN722N-WLAN-Stick-USB-2.0-150MBit-s_User_Guide.pdf](https://github.com/lukasholtkamp/b.ob/files/15348116/TP-LINK-TL-WN722N-WLAN-Stick-USB-2.0-150MBit-s_User_Guide.pdf) |
 | Emergency Stop Switch Push Button 660V 10A    |-|
+| Buck converter LM2596S     | [LM2596_datasheet.pdf](https://github.com/user-attachments/files/15509898/LM2596_datasheet.pdf) |
 # Software
