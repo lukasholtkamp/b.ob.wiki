@@ -48,18 +48,18 @@ In this circuit, an n-channel MOSFET is used to control a direction signal sent 
 ### Controller Signal is 3.3V
 - **Source Voltage (V_S)**: 3.3V
 - **Gate Voltage (V_G)**: 3.3V (from GPIO pin)
-- **Gate-Source Voltage (V_{GS})**: 
-  - The voltage difference between the gate and source is 0V (V_{GS} = V_G - V_S = 3.3V - 3.3V = 0V).
-  - Since V_{GS} = 0V, the MOSFET is in the cutoff region and is turned off.
+- **Gate-Source Voltage (V_GS)**: 
+  - The voltage difference between the gate and source is 0V (V_GS = V_G - V_S = 3.3V - 3.3V = 0V).
+  - Since V_GS = 0V, the MOSFET is in the cutoff region and is turned off.
 - **Drain Voltage**: 5V (from the 5V supply through the 10k Ohm resistor)
 - **Motor Driver Input**: Receives a high signal (5V)
 
 ### Controller Signal is 0V
 - **Source Voltage (V_S)**: 0V
 - **Gate Voltage (V_G)**: 3.3V (from GPIO pin)
-- **Gate-Source Voltage (V_{GS})**: 
-  - The voltage difference between the gate and source is 3.3V (V_{GS} = V_G - V_S = 3.3V - 0V = 3.3V).
-  - Since V_{GS} = 3.3V, the MOSFET is in the saturation or linear region and is turned on.
+- **Gate-Source Voltage (V_GS)**: 
+  - The voltage difference between the gate and source is 3.3V (V_GS = V_G - V_S = 3.3V - 0V = 3.3V).
+  - Since V_GS = 3.3V, the MOSFET is in the saturation or linear region and is turned on.
 - **Drain Voltage**: Close to 0V (pulled down by the MOSFET)
 - **Motor Driver Input**: Receives a low signal (close to 0V)
 
@@ -67,7 +67,7 @@ In this circuit, an n-channel MOSFET is used to control a direction signal sent 
 The 10k Ohm resistor between the gate and source ensures stable operation by influencing the gate-source voltage relationship. It provides a discharge path for the gate capacitance when the source voltage drops, helping stabilize the gate voltage when the source voltage changes.
 
 ## Summary
-- **Gate-Source Resistor**: Ensures stable switching by influencing V_{GS}.
+- **Gate-Source Resistor**: Ensures stable switching by influencing V_GS.
 - **When Controller Signal is High (3.3V)**: 
   - MOSFET is off, and the motor driver sees 5V (high signal).
 - **When Controller Signal is Low (0V)**:
