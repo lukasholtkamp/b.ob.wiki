@@ -16,11 +16,11 @@ Before getting into the software details of Bob, you can explore the hardware co
 
 # Setup and Tutorials
 
-## *Linux
+## Linux
 If you haven't worked with Linux before, this video provides a good overview:
 [Linux Crash Course for Beginners](https://www.youtube.com/watch?v=BMGixkvJ-6w)
 
-## *Git
+## Git
 #### Getting Started with Git 
 If you're new to Git, the first step is to install it on your Ubuntu system. Here's how to do it:
 
@@ -72,7 +72,7 @@ sudo apt-get update
 sudo apt-get install gitk
 ``` 
 
-## *VS Code
+## VS Code
 
 #### Installing VS Code on Ubuntu
 
@@ -101,7 +101,7 @@ In addition, you can download the following extensions:
 - ROS Extension
 - Remote - SSH Extension
 
-## *ROS
+## ROS2
 
 [ROS (Robot Operating System)](https://www.ros.org/) is a framework that provides libraries and tools to help software developers create robot applications. It offers functionality such as hardware abstraction, device drivers, communication between processes, and package management. ROS is widely used in robotics research and industrial applications.
 
