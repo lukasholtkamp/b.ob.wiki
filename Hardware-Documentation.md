@@ -29,6 +29,8 @@ For the detailed circuit diagram, click the link below:<br>
 | *Raspberry Pi 4 Pinout* |
 
 # MOSFET Circuit Explanation
+![MOSFET_Circuit](https://github.com/lukasholtkamp/b.ob/assets/94400561/d4e5aea1-5d04-4ca2-a9c8-e3646cdc332d)
+
 
 ## Circuit Description
 
@@ -77,6 +79,11 @@ In this configuration, the MOSFET acts as a switch controlled by the controller 
 
 Here is a simulation circuit: [Simulation Link](https://tinyurl.com/27yhb4qm).
 You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe the output voltage at M_LEFT - M_RIGHT_F/R.
+
+
+
+
+
 
 
 
