@@ -20,6 +20,8 @@ The following components were used to build B.ob.
 | Metal film resistors     | [MFLR_datasheet.pdf](https://github.com/user-attachments/files/15510099/MFLR_datasheet.pdf) |
 
 # Software
-
+To use b.ob you have to install the following operating system and packages 
+* Linux Ubuuntu 22.04 or newer
+* 
 
 
