@@ -118,9 +118,6 @@ Additionally, if you prefer learning ROS concepts in C++, you can watch this vid
 
 After understanding the basics, you can explore more tutorials on topics like turtlesim, services, and clients in the [ROS Documentation](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries.html).
 
-
-### Toolchain
-
 ## Fritzing 
 ```
 sudo apt-get install fritzing
