@@ -120,3 +120,8 @@ After understanding the basics, you can explore more tutorials on topics like tu
 
 
 ### Toolchain
+
+## Fritzing 
+```
+sudo apt-get install fritzing
+```
