@@ -3,10 +3,10 @@ Status: 09.04.2024
 
 # Wiring Diagram
 
-![B ob_Breadboard_WiringDiagram_V1](https://github.com/lukasholtkamp/b.ob/assets/94400561/1992ef49-7069-4cba-a9d4-47a28d43fee5)
+![B ob_Breadboard_WiringDiagram_V2](https://github.com/lukasholtkamp/b.ob/assets/94400561/8c2ca1f6-be7e-4d81-99a1-40730aac1c99)
 
 For the detailed circuit diagram, click the link below:<br>
-[B.ob_CircuitDiagram_V1.pdf](https://github.com/user-attachments/files/15529569/B.ob_CircuitDiagram_V1.pdf)
+[B.ob_CircuitDiagram_V2.pdf](https://github.com/user-attachments/files/15544280/B.ob_CircuitDiagram_V2.pdf)
 
 ### Circuit Signals
 
