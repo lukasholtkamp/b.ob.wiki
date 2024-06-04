@@ -9,12 +9,16 @@
 
 7. Steering:
   * RT --> Forward
-  * LT --> Reverse
+  * LT --> Backward
   * LSB --> Turning
-![Diagram](https://github.com/lukasholtkamp/b.ob/assets/138714463/38bd3be8-b94b-432c-b7cb-f6677a8d4dc2)
-Source: [https://gist.github.com/palmerj/586375bcc5bc83ccdaf00c6f5f863e86](https://gist.github.com/palmerj/586375bcc5bc83ccdaf00c6f5f863e86)
+
 
 8. Press Button B to shut the program down
+
+![XBox-Diagram-1](https://github.com/lukasholtkamp/b.ob/assets/94400561/63e9f265-b547-45ce-9b07-88d4bf755e0f)
+
+![XBox-Diagram-2](https://github.com/lukasholtkamp/b.ob/assets/94400561/d91b6964-184f-48ac-a3ac-5938728c4bb9)
+
 
 # Configuration Guide
 ## Teleoperation Configuration
