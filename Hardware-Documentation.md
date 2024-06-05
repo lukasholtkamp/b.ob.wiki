@@ -107,8 +107,8 @@ You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe th
 | RSB-Y         | 3          |
 | RT         | 4          |
 | LT         | 5          |
-| DPad-X         | 6          |
-| DPad-Y         | 7          |
+| D-Pad-X         | 6          |
+| D-Pad-Y         | 7          |
 
 
 
