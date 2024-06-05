@@ -80,6 +80,24 @@ In this configuration, the MOSFET acts as a switch controlled by the controller 
 Here is a simulation circuit: [Simulation Link](https://tinyurl.com/27yhb4qm).
 You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe the output voltage at M_LEFT - M_RIGHT_F/R.
 
+# Gamepad
+
+## Buttons
+
+| Button | Number |
+|-------------|------------|
+| A         | 0          |
+| B         | 1          |
+| X         | 3          |
+| Y         | 4          |
+| LB         | 6          |
+| RB         | 7          |
+|         | 11          |
+|         | 13          |
+|         | 14          |
+|         | 33          |
+|         | 32          |
+
 
 
 
