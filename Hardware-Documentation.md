@@ -98,6 +98,22 @@ You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe th
 |         | 33          |
 |         | 32          |
 
+## Axes
+
+| Axes | Number |
+|-------------|------------|
+| A         | 0          |
+| B         | 1          |
+| X         | 3          |
+| Y         | 4          |
+| LB         | 6          |
+| RB         | 7          |
+| Menu         | 11          |
+| LSB         | 13          |
+| RSB         | 14          |
+|         | 33          |
+|         | 32          |
+
 
 
 
