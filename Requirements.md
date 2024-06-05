@@ -25,5 +25,11 @@ To use b.ob you have to install the following operating system
 * Linux Ubuuntu 22.04 or newer
 Over the Terminal you have to install now the following packages
 * Ros2 humble or newer 
-* 
+* Gazebo
+* Rviz2
+* rplidar
+* teleop-twist-keyboard
+* teleop-twist-joy
+* ros2_control
+* ros2_controllers
 
