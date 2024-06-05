@@ -33,3 +33,7 @@ Over the Terminal you have to install now the following packages
 * ros2_control
 * ros2_controllers
 
+You can install most of the packages over the following command:
+```
+sudo apt-get install ros-humble-{pkg-name}
+```
