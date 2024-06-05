@@ -3,7 +3,7 @@ This article lists the most necessary software that need to be met.
 Status: 09.04.2024  
 
 # RQT graph
-![Screenshot from 2024-05-21 12-06-21](https://github.com/lukasholtkamp/b.ob/assets/138714463/49ea0fbf-66a7-4870-a73d-f380194bf6e3)
+![Screenshot from 2024-06-05 08-54-47](https://github.com/lukasholtkamp/b.ob/assets/138714463/f5a53510-31aa-4fcb-bdd7-a99b880f8d7d)
 * Joy Node:
   * This publishes what buttons and axes are being pressed/moved.
 * Drive Selection Node
@@ -18,6 +18,11 @@ Status: 09.04.2024
   * This takes in the state interfaces and sends this information along with a robot description to the control manager.
 * Control manager Node:
   * This takes in the description of the robot and is able to output the position and velocity information.
+* Transform listener Node:
+  * This transforms the axis according to ros2 control to be reflected in rviz
+* Rplidar Composition Node:
+  * This Node gets the lidar information and publishes it on the /scan topic
+
 
 # Raspberry Pi
 ## Connecting to Raspberry Pi (Rpi)
