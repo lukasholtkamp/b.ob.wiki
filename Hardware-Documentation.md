@@ -92,9 +92,9 @@ You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe th
 | Y         | 4          |
 | LB         | 6          |
 | RB         | 7          |
-|         | 11          |
-|         | 13          |
-|         | 14          |
+| Menu         | 11          |
+| LSB         | 13          |
+| RSB         | 14          |
 |         | 33          |
 |         | 32          |
 
