@@ -101,17 +101,15 @@ You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe th
 
 | Axes | Number |
 |-------------|------------|
-| A         | 0          |
-| B         | 1          |
-| X         | 3          |
-| Y         | 4          |
-| LB         | 6          |
-| RB         | 7          |
-| Menu         | 11          |
-| LSB         | 13          |
-| RSB         | 14          |
-|         | 33          |
-|         | 32          |
+| LSB-X         | 0          |
+| LSB-Y         | 1          |
+| RSB-X         | 2          |
+| RSB-Y         | 3          |
+| RT         | 4          |
+| LT         | 5          |
+| DPad-X         | 6          |
+| DPad-Y         | 7          |
+
 
 
 
