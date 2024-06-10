@@ -6,7 +6,7 @@ Status: 09.04.2024
 ![B ob_Breadboard_WiringDiagram_V2](https://github.com/lukasholtkamp/b.ob/blob/base/fritzing/B.ob/B.ob_bb/B.ob_Breadboard_WiringDiagram_V2.jpg)
 
 For the detailed circuit diagram, click the link below:<br>
-[B.ob_CircuitDiagram_V2.pdf](https://github.com/lukasholtkamp/b.ob/blob/base/fritzing/B.ob/B.ob_cd/B.ob_CircuitDiagram_V2.pdf)
+[B.ob_CircuitDiagram_V2.pdf](https://github.com/lukasholtkamp/b.ob/blob/base/fritzing/B.ob/B.ob_cd/B.ob_CircuitDiagram_V2.pdf)<br>
 [B.ob_fritzing.fzz](https://github.com/lukasholtkamp/b.ob/blob/base/fritzing/B.ob/B.ob_Wiring.fzz)
 
 ### Circuit Signals
