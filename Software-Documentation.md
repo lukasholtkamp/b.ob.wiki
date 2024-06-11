@@ -23,6 +23,12 @@ Status: 09.04.2024
 * Rplidar Composition Node:
   * This Node gets the lidar information and publishes it on the /scan topic
 
+# Doxygen
+## Generating website
+´´´
+cd b.ob/docs
+doxygen dconfig
+´´´
 
 # Raspberry Pi (Rpi)
 ## Enable ssh on Rpi
