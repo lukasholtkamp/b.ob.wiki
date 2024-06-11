@@ -45,7 +45,7 @@ Linux Ubuuntu 22.04
 * ros-humble-robot-localization
 * ros-humble-twist-mux
 
-# GPIO
+## GPIO
 To use gpio pins, you need to install pigpio
 
 
