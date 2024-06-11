@@ -147,3 +147,8 @@ sudo apt upgrade
 sudo apt-get install fritzing
 ```
 4. Once the installation is complete, you can launch Fritzing from the applications menu or by typing `fritzing` in the terminal.
+
+## Doxygen
+```
+sudo apt install doxygen
+```
