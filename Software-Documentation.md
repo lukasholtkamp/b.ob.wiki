@@ -24,8 +24,18 @@ Status: 09.04.2024
   * This Node gets the lidar information and publishes it on the /scan topic
 
 
-# Raspberry Pi
-## Connecting to Raspberry Pi (Rpi)
+# Raspberry Pi (Rpi)
+## Enable ssh on Rpi
+with Rpi connected to a display, type in a terminal
+```
+sudo apt update
+sudo apt install openssh-server -y
+sudo ufw allow ssh
+sudo systemctl status ssh
+```
+if succesful, the status should be active
+
+## Connecting to Rpi
 
 ### Finding IP Address
 To connect to Rpi via ssh, you need the IP address. You can run the following code in a terminal <br />
