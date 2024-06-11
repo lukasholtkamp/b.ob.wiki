@@ -21,19 +21,38 @@ The following components were used to build B.ob.
 | RPLIDAR A1 360°     | [RPLIDAR A1_datasheet.pdf](https://github.com/user-attachments/files/15544210/RPLIDAR.A1_datasheet.pdf) <br> [RPLIDAR A1_usermanual.pdf](https://github.com/user-attachments/files/15544214/RPLIDAR.A1_usermanual.pdf)|
 
 # Software
-To use b.ob you have to install the following operating system 
-* Linux Ubuuntu 22.04 or newer
+## Operating System 
+Linux Ubuuntu 22.04
 
-Over the Terminal you have to install now the following packages
-* Ros2 humble or newer 
-* Gazebo
-* rplidar
-* teleop-twist-keyboard
-* teleop-twist-joy
-* ros2_control
-* ros2_controllers
+## ROS version
+* Humble
+
+## Software
+* Git
+
+## Packages
+* ros-humble-ros-gz
+* ros-humble-ros2-control
+* ros-humble-ros2-controllers
+* libi2c-dev
+* i2c-tools
+* libi2c0
+* ros-humble-gazebo-ros-pkgs
+* ros-humble-xacro
+* ros-humble-slam-toolbox
+* ros-humble-navigation2
+* ros-humble-nav2-bringup
+* ros-humble-robot-localization
+* ros-humble-twist-mux
+
+# GPIO
+To use gpio pins, you need to install pigpio
+
 
 You can install most of the packages over the following command:
 ```
-sudo apt-get install ros-humble-{pkg-name}
+sudo apt-get install <package-name>
 ```
+
+You can run the following bash script to install all dependencies and packages needed:
+
