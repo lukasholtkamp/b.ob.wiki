@@ -48,7 +48,7 @@ Linux Ubuuntu 22.04
 ## GPIO
 To use gpio pins, you need to install pigpio
 
-
+## Installing packages
 You can install most of the packages over the following command:
 ```
 sudo apt-get install <package-name>
