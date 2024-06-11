@@ -54,5 +54,68 @@ You can install most of the packages over the following command:
 sudo apt-get install <package-name>
 ```
 
-You can run the following bash script to install all dependencies and packages needed:
+You can run the following bash script to install all dependencies and packages needed (replace username and email):
+```
+#!/bin/sh
 
+sudo apt-get update -y
+sudo apt-get upgrade -y
+
+# git
+sudo apt install git -y
+sudo apt-get update -y
+sudo apt-get install gitk -y
+git config --global user.name "<GITHUB-USERNAME>"
+git config --global user.email "<GITHUB-EMAIL>"
+
+
+# locale
+sudo apt-get update && sudo apt-get install locales -y
+sudo locale-gen en_US en_US.UTF-8
+sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+
+# sources
+sudo apt-get install software-properties-common -y
+sudo add-apt-repository universe
+sudo apt-get update && sudo apt-get install curl -y
+sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+
+# Ros Humble
+sudo apt-get update -y
+sudo apt-get upgrade -y
+sudo apt-get install ros-humble-desktop -y
+sudo apt-get install ros-dev-tools -y
+
+echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
+
+sudo apt-get install python3-colcon-common-extensions -y
+
+sudo apt-get update && sudo apt-get upgrade -y
+sudo apt-get install software-properties-common -y
+sudo add-apt-repository universe -y
+
+# Ros extensions
+sudo apt-get update -y
+sudo apt-get install ros-humble-ros-gz -y
+sudo apt-get install ros-humble-ros2-control ros-humble-ros2-controllers -y
+sudo apt-get install libi2c-dev i2c-tools libi2c0 -y
+sudo apt-get install ros-humble-gazebo-ros-pkgs -y
+sudo apt-get install ros-humble-xacro -y
+sudo apt-get install ros-humble-slam-toolbox -y
+sudo apt-get install ros-humble-navigation2 ros-humble-nav2-bringup -y
+sudo apt-get install ros-humble-robot-localization -y
+sudo apt-get install ros-humble-twist-mux -y
+
+# pigpiod
+cd ~
+wget https://github.com/joan2937/pigpio/archive/master.zip
+unzip master.zip
+cd pigpio-master
+make
+sudo make install
+cd ~
+
+sudo apt install python-setuptools python3-setuptools -y
+```
