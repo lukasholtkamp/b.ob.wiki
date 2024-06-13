@@ -123,9 +123,14 @@ The RPLIDAR A1 by SLAMTEC is a compact 360° LiDAR with a range of 0.15 - 12 met
     </td>
     <td style="vertical-align: top;">
       <img src="https://github.com/lukasholtkamp/b.ob/assets/94400561/a52a3c64-be18-4752-a5af-e15359daa01e" alt="RPLIDAR A1M8" style="max-width: 200px;">
+       <ul>
+         Source: [https://www.waveshare.com/rplidar-a1.htm](https://www.waveshare.com/rplidar-a1.htm)
+      </ul>
     </td>
   </tr>
 </table>
+
+[https://www.waveshare.com/rplidar-a1.htm](https://www.waveshare.com/rplidar-a1.htm)
 
 # IMU
 
