@@ -92,16 +92,6 @@ You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe th
 - The battery must not be short-circuited under any circumstances.
 - The battery voltage per cell must be greater than 3.3V and smaller than 4.2V.
 - The Battery should not be stored on 4.2V (100%) over a longer period, for better battery health.
-# Wheel
-
-## Wheel Driver
-
-### Running the Motor Driver test
-
-
-## Wheel Encoder & Alarm
-### Running the Motor Driver test
-
 
 # LIDAR
 
@@ -129,9 +119,49 @@ The RPLIDAR A1 by SLAMTEC is a compact 360° LiDAR with a range of 0.15 - 12 met
   </tr>
 </table>
 
-
+<br>
 
 # IMU
+
+The MPU6050 module integrates a MEMS 3-axis accelerometer and 3-axis gyroscope, allowing measurement of acceleration, velocity, orientation, displacement, and other motion-related parameters of a system or object.
+
+<table style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <td style="padding-right: 60px; vertical-align: top;">
+      <strong>Features:</strong><br><br>
+      <ul>
+        <li>Power Supply: 3-5V</li>
+        <li>Communication: I2C protocol</li>
+        <li>Built-in 16-bit ADC provides high accuracy</li>
+        <li>Built-in DMP provides high computational power</li>
+        <li>Interfaces with other IIC devices like magnetometers</li>
+        <li>Configurable IIC Address</li>
+        <li>In-built Temperature sensor</li>
+      </ul>
+    </td>
+    <td style="vertical-align: top;">
+      <img src="https://github.com/lukasholtkamp/b.ob/assets/94400561/0aa999da-84a3-40f7-9524-dd7a670c15ff" alt="MPU6050 Module" style="max-width: 200px;">
+      <br><br>
+      <strong>Source:</strong> <a href="https://components101.com/sensors/mpu6050-module">https://components101.com/sensors/mpu6050-module</a>
+    </td>
+  </tr>
+</table>
+
+
+### MPU6050 Pinout Configuration
+
+| Pin Number | Pin Name                  | Description                                                                 |
+|------------|---------------------------|-----------------------------------------------------------------------------|
+| 1          | Vcc                       | Provides power for the module, can be +3.3V to +5V. Typically +5V is used      |
+| 2          | Ground                    | Connected to Ground of system                                               |
+| 3          | Serial Clock (SCL)         | Used for providing clock pulse for I2C Communication                         |
+| 4          | Serial Data (SDA)          | Used for transferring Data through I2C communication                         |
+| 5          | Auxiliary Serial Data (XDA)| Can be used to interface other I2C modules with MPU6050. It is optional      |
+| 6          | Auxiliary Serial Clock (XCL)| Can be used to interface other I2C modules with MPU6050. It is optional      |
+| 7          | AD0                       | If more than one MPU6050 is used with a single MCU, then this pin can be used to vary the address |
+| 8          | Interrupt (INT)            | Interrupt pin to indicate that data is available for MCU to read            |
+
+
 
 
 
