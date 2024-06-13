@@ -105,9 +105,10 @@ The RPLIDAR A1 by SLAMTEC is a compact 360° LiDAR with a range of 0.15 - 12 met
         <li>Range: 0.15 - 12m</li>
         <li>Sampling Rate: 8000 samples/sec</li>
         <li>Accuracy: < 1% / 0.2cm</li>
-        <li>Power Supply: USB</li>
+        <li>Power Supply: 5V</li>
+        <li>Powe Consumption: 0.5W</li>
+        <li>Operation Current: 100mA</li>
         <li>Weight: 170g</li>
-        <li>Power Consumption: 350mA</li>
         <li>Interfaces: USB/UART, 8bit & 1 Stop Bit</li>
       </ul>
     </td>
