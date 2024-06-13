@@ -134,6 +134,8 @@ gnome-terminal -- .start_up.sh
 
 ## Buttons and Axes
 
+#### Xbox One Controller
+
 | Button  | Number|| Axes | Number |
 |-------------|------------|------------|-------------|------------|
 | A         | 0       || LSB-X      | 0          |
