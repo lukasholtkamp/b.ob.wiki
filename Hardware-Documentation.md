@@ -37,12 +37,12 @@ For the detailed circuit diagram, click the link below:<br>
 
 ## Circuit Description
 
-In this circuit, an n-channel MOSFET is used to control a direction signal sent to a motor driver. The MOSFET's gate is driven by a 3.3V GPIO pin, and the source is connected to a controller signal, which can be either 0V or 3.3V. A 10k Ohm resistor is connected between the gate and the source, and another 10k Ohm resistor is connected between the drain and a 5V power supply. The drain also connects to the motor driver's direction input.
+In this circuit, an n-channel MOSFET is used to control a direction signal sent to a motor driver. The MOSFET's gate is driven by a 3.3V GPIO pin, and the source is connected to a controller signal, which can be either 0V or 3.3V. A 10kΩ resistor is connected between the gate and the source, and another 10kΩ resistor is connected between the drain and a 5V power supply. The drain also connects to the motor driver's direction input.
 
 ### Components
 - **MOSFET**: n-channel type
-- **Gate Resistor**: 10k Ohm (between gate and source)
-- **Drain Resistor**: 10k Ohm (between drain and 5V supply)
+- **Gate Resistor**: 10kΩ (between gate and source)
+- **Drain Resistor**: 10kΩ (between drain and 5V supply)
 - **GPIO Pin**: Provides 3.3V to the gate
 - **Controller Signal**: Provides 0V or 3.3V to the source
 - **Power Supply**: 5V connected to the drain through a resistor
@@ -56,7 +56,7 @@ In this circuit, an n-channel MOSFET is used to control a direction signal sent 
 - **Gate-Source Voltage (V_GS)**: 
   - The voltage difference between the gate and source is 0V (V_GS = V_G - V_S = 3.3V - 3.3V = 0V).
   - Since V_GS = 0V, the MOSFET is in the cutoff region and is turned off.
-- **Drain Voltage**: 5V (from the 5V supply through the 10k Ohm resistor)
+- **Drain Voltage**: 5V (from the 5V supply through the 10kΩ resistor)
 - **Motor Driver Input**: Receives a high signal (5V)
 
 ### Controller Signal is 0V
@@ -69,7 +69,7 @@ In this circuit, an n-channel MOSFET is used to control a direction signal sent 
 - **Motor Driver Input**: Receives a low signal (close to 0V)
 
 ## Role of the Gate-Source Resistor
-The 10k Ohm resistor between the gate and source ensures stable operation by influencing the gate-source voltage relationship. It provides a discharge path for the gate capacitance when the source voltage drops, helping stabilize the gate voltage when the source voltage changes.
+The 10kΩ resistor between the gate and source ensures stable operation by influencing the gate-source voltage relationship. It provides a discharge path for the gate capacitance when the source voltage drops, helping stabilize the gate voltage when the source voltage changes.
 
 ## Summary
 - **Gate-Source Resistor**: Ensures stable switching by influencing V_GS.
