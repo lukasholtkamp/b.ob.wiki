@@ -11,7 +11,7 @@ bash run_sim.sh
 source install/setup.bash
 ```
 ```
-ros2 launch bob launch_sim.launch.py
+ros2 launch bob_simulation launch_sim.launch.py
 ```
 ## Rviz
 If you want to view sensor data on Rviz, in a separate terminal run:
