@@ -107,10 +107,10 @@ You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe th
 
 The RPLIDAR A1 by SLAMTEC is a compact 360° LiDAR with a range of 0.15 - 12 meters, ideal for SLAM, HRI, and navigation applications. It includes a USB UART adapter for easy integration and supports various ROS packages and Arduino libraries.
 
-<table>
+<table style="border-collapse: collapse; width: 100%;">
   <tr>
-    <td>
-      Technical specifications:<br> <br>
+    <td style="padding-right: 60px; vertical-align: top;">
+      <strong>Technical specifications:</strong><br><br>
       <ul>
         <li>Range: 0.15 - 12m</li>
         <li>Sampling Rate: 8000 samples/sec</li>
@@ -121,12 +121,11 @@ The RPLIDAR A1 by SLAMTEC is a compact 360° LiDAR with a range of 0.15 - 12 met
         <li>Interfaces: USB/UART, 8bit & 1 Stop Bit</li>
       </ul>
     </td>
-    <td>
+    <td style="vertical-align: top;">
       <img src="https://github.com/lukasholtkamp/b.ob/assets/94400561/a52a3c64-be18-4752-a5af-e15359daa01e" alt="RPLIDAR A1M8" style="max-width: 200px;">
     </td>
   </tr>
 </table>
-
 
 # IMU
 
