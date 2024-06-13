@@ -19,6 +19,7 @@ The following components were used to build B.ob.
 | 2x MOSFET, N-Kanal     | [IRFD210_IR_datasheer.pdf](https://github.com/user-attachments/files/15509974/IRFD210_IR_datasheer.pdf) |
 | Metal film resistors     | [MFLR_datasheet.pdf](https://github.com/user-attachments/files/15510099/MFLR_datasheet.pdf) |
 | RPLIDAR A1 360°     | [RPLIDAR A1_datasheet.pdf](https://github.com/user-attachments/files/15544210/RPLIDAR.A1_datasheet.pdf) <br> [RPLIDAR A1_usermanual.pdf](https://github.com/user-attachments/files/15544214/RPLIDAR.A1_usermanual.pdf)|
+| MPU6050 board   | [MPU605_datasheet.pdf](https://github.com/user-attachments/files/15818556/MPU605_datasheet.pdf) |
 
 # Rpi Software
 ## Operating System 
