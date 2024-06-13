@@ -92,8 +92,6 @@ You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe th
 - The battery must not be short-circuited under any circumstances.
 - The battery voltage per cell must be greater than 3.3V and smaller than 4.2V.
 - The Battery should not be stored on 4.2V (100%) over a longer period, for better battery health.
-
-
 # Wheel
 
 ## Wheel Driver
@@ -103,5 +101,35 @@ You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe th
 
 ## Wheel Encoder & Alarm
 ### Running the Motor Driver test
+
+
+# LIDAR
+
+The RPLIDAR A1 by SLAMTEC is a compact 360° LiDAR with a range of 0.15 - 12 meters, ideal for SLAM, HRI, and navigation applications. It includes a USB UART adapter for easy integration and supports various ROS packages and Arduino libraries.
+
+<table>
+  <tr>
+    <td>
+      Technical specifications:<br> <br>
+      <ul>
+        <li>Range: 0.15 - 12m</li>
+        <li>Sampling Rate: 8000 samples/sec</li>
+        <li>Accuracy: < 1% / 0.2cm</li>
+        <li>Power Supply: USB</li>
+        <li>Weight: 170g</li>
+        <li>Power Consumption: 350mA</li>
+        <li>Interfaces: USB/UART, 8bit & 1 Stop Bit</li>
+      </ul>
+    </td>
+    <td>
+      <img src="https://github.com/lukasholtkamp/b.ob/assets/94400561/a52a3c64-be18-4752-a5af-e15359daa01e" alt="RPLIDAR A1M8" style="max-width: 200px;">
+    </td>
+  </tr>
+</table>
+
+
+# IMU
+
+
 
 
