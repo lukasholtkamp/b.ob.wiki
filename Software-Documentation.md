@@ -122,12 +122,6 @@ Add a new start up program called start_up with the command
 gnome-terminal -- .start_up.sh
 ```
 
-
-# Emergency Button
-- The emergency stop switch must be quickly accessible.
-- The emergency stop switch must switch off all actuators on the hardware side.
-- The emergency stop circuit must be implemented as normally closed.
-
 # Gamepad
 
 - The Xbox gamepad is to be used as a manual input device.
@@ -199,22 +193,6 @@ trust YOUR_MAC_ADRESS
 * Leave the Bluetooth-Tool with Ctrl-D
 
 ## Running the Joy Node:
-
-# Battery
-- The battery must not be short-circuited under any circumstances.
-- The battery voltage per cell must be greater than 3.3V and smaller than 4.2V.
-- The Battery should not be stored on 4.2V (100%) over a longer period, for better battery health.
-
-
-# Wheel
-
-## Wheel Driver
-
-### Running the Motor Driver test
-
-
-## Wheel Encoder & Alarm
-### Running the Motor Driver test
 
 
 Good examples:
