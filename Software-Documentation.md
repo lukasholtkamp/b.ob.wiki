@@ -129,12 +129,43 @@ gnome-terminal -- .start_up.sh
 - The emergency stop circuit must be implemented as normally closed.
 
 # Gamepad
+
 - The Xbox gamepad is to be used as a manual input device.
 - The assignment of the buttons must be documented to exclude duplicate use.
 - The gamepad must be able to connect to b.ob automatically.
 - Various driving modes can be started and stopped via the gamepad.
 - A software emergency stop is to be triggered via the Xbox gamepad, which switches off the actuators on the software side.
 - It must be possible to shut down the connected controller via the gamepad.
+
+
+## Buttons
+
+| Button | Number |
+|-------------|------------|
+| A         | 0          |
+| B         | 1          |
+| X         | 3          |
+| Y         | 4          |
+| LB         | 6          |
+| RB         | 7          |
+| View         | 10          |
+| Menu         | 11          |
+| LSB         | 13          |
+| RSB         | 14          |
+
+## Axes
+
+| Axes | Number |
+|-------------|------------|
+| LSB-X         | 0          |
+| LSB-Y         | 1          |
+| RSB-X         | 2          |
+| RSB-Y         | 3          |
+| RT         | 4          |
+| LT         | 5          |
+| D-Pad-X         | 6          |
+| D-Pad-Y         | 7          |
+
 
 ## Connecting the Gamepad to the Pi
 When the Gamepad not connect automatically to the Robot, follow the following steps:
