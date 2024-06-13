@@ -149,6 +149,7 @@ sudo apt-get install fritzing
 4. Once the installation is complete, you can launch Fritzing from the applications menu or by typing `fritzing` in the terminal.
 
 ## Doxygen
+Doxygen is a tool for generating documentation from source code, making it easier to understand and maintain projects.<br>To install Doxygen on Ubuntu, use:
 ```
 sudo apt install doxygen
 ```
