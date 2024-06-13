@@ -82,7 +82,7 @@ In this configuration, the MOSFET acts as a switch controlled by the controller 
 
 Here is a simulation circuit: [Simulation Link](https://tinyurl.com/27yhb4qm).
 You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe the output voltage at M_LEFT - M_RIGHT_F/R.
-
+<br> <br>
 # Emergency Button
 - The emergency stop switch must be quickly accessible.
 - The emergency stop switch must switch off all actuators on the hardware side.
