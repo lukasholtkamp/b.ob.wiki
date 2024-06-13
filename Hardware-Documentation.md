@@ -24,6 +24,8 @@ For the detailed circuit diagram, click the link below:<br>
 | Right-F/R         | 35          |  GPIO 19        | White      |
 | Left-PWM         | 33          |  GPIO 13        | Orange      |
 | Right-PWM         | 32          |  GPIO 12        | Orange      |
+| SDA         | 3          |  GPIO 2        | Purple      |
+| SCL         | 4          |  GPIO 3        | Yellow      |
 
 | ![Rasberry-Pi-4_Pinout](https://github.com/lukasholtkamp/b.ob/assets/94400561/42cf8ead-288b-4bab-b721-64130baa1901) |
 |:--:|
