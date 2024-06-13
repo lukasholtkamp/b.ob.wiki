@@ -132,33 +132,20 @@ gnome-terminal -- .start_up.sh
 - It must be possible to shut down the connected controller via the gamepad.
 
 
-## Buttons
+## Buttons and Axes
 
-| Button | Number |
-|-------------|------------|
-| A         | 0          |
-| B         | 1          |
-| X         | 3          |
-| Y         | 4          |
-| LB         | 6          |
-| RB         | 7          |
-| View         | 10          |
-| Menu         | 11          |
-| LSB         | 13          |
-| RSB         | 14          |
-
-## Axes
-
-| Axes | Number |
-|-------------|------------|
-| LSB-X         | 0          |
-| LSB-Y         | 1          |
-| RSB-X         | 2          |
-| RSB-Y         | 3          |
-| RT         | 4          |
-| LT         | 5          |
-| D-Pad-X         | 6          |
-| D-Pad-Y         | 7          |
+| Button  | Number|| Axes | Number |
+|-------------|------------|------------|-------------|------------|
+| A         | 0       || LSB-X      | 0          |
+| B         | 1       || LSB-Y      | 1          |
+| X         | 3       || RSB-X      | 2          | 
+| Y         | 4       || RSB-Y      | 3          |
+| LB        | 6       || RT         | 4          |
+| RB        | 7       || LT         | 5          |
+| View      | 10      || D-Pad-X    | 6          |
+| Menu      | 11      || D-Pad-Y    | 7          |   
+| LSB       | 13      ||    
+| RSB       | 14      ||
 
 
 ## Connecting the Gamepad to the Pi
