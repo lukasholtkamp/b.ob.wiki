@@ -44,6 +44,11 @@ if succesful, the status should be active
 ## Connecting to Rpi
 
 ### Finding IP Address
+Make sure you have arp-scan installed
+```
+sudo apt install arp-scan
+```
+
 To connect to Rpi via ssh, you need the IP address. You can run the following code in a terminal <br />
 ```
 sudo arp-scan -l
