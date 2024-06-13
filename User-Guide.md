@@ -19,7 +19,7 @@
 
 ![XBox-Diagram-2](https://github.com/lukasholtkamp/b.ob/assets/94400561/d91b6964-184f-48ac-a3ac-5938728c4bb9)
 
-source: [https://www.ebgames.com.au/product/xbox-series-x/267808-xbox-wireless-controller-carbon-black](https://www.ebgames.com.au/product/xbox-series-x/267808-xbox-wireless-controller-carbon-black)
+Source: [https://www.ebgames.com.au/product/xbox-series-x/267808-xbox-wireless-controller-carbon-black](https://www.ebgames.com.au/product/xbox-series-x/267808-xbox-wireless-controller-carbon-black)
 # Configuration Guide
 ## Teleoperation Configuration
 ### Parameters
