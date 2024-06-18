@@ -100,6 +100,7 @@ sudo add-apt-repository universe -y
 # Ros extensions
 sudo apt-get update -y
 sudo apt-get install ros-humble-ros-gz -y
+sudo apt-get install ros-humble-gazebo-ros2-control -y
 sudo apt-get install ros-humble-ros2-control ros-humble-ros2-controllers -y
 sudo apt-get install libi2c-dev i2c-tools libi2c0 -y
 sudo apt-get install ros-humble-gazebo-ros-pkgs -y
