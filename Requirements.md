@@ -106,6 +106,7 @@ sudo apt-get install ros-humble-ros2-control ros-humble-ros2-controllers -y
 sudo apt-get install libi2c-dev i2c-tools libi2c0 -y
 sudo apt-get install ros-humble-gazebo-ros-pkgs -y
 sudo apt-get install ros-humble-xacro -y
+sudo apt-get install ros-humble-rplidar-ros -y
 sudo apt-get install ros-humble-slam-toolbox -y
 sudo apt-get install ros-humble-navigation2 ros-humble-nav2-bringup -y
 sudo apt-get install ros-humble-robot-localization -y
