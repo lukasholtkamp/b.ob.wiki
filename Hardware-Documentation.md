@@ -3,11 +3,11 @@ Status: 09.04.2024
 
 # Wiring Diagram
 
-![B ob_Breadboard_WiringDiagram](https://github.com/lukasholtkamp/b.ob/assets/94400561/f47d2ff9-86ab-44c0-8745-ca5daf48daa9)
-
+![B ob_Breadboard_WiringDiagram](https://github.com/lukasholtkamp/b.ob/blob/base/fritzing/B.ob/B.ob_bb/B.ob_Breadboard_WiringDiagram.jpg)
 
 For the detailed circuit diagram, click the link below:<br>
-[B.ob_CircuitDiagram.pdf](https://github.com/user-attachments/files/15896218/B.ob_CircuitDiagram.pdf)
+[B.ob_CircuitDiagram.pdf](https://github.com/lukasholtkamp/b.ob/blob/base/fritzing/B.ob/B.ob_cd/B.ob_CircuitDiagram.pdf)<br>
+[B.ob_fritzing.fzz](https://github.com/lukasholtkamp/b.ob/blob/base/fritzing/B.ob/B.ob_Wiring.fzz)
 
 ### Circuit Signals
 
