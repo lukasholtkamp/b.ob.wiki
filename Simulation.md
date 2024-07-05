@@ -13,6 +13,8 @@ source install/setup.bash
 ```
 ros2 launch bob_simulation launch_sim.launch.py
 ```
+# Creating urdf
+
 # Rviz
 If you want to view sensor data on Rviz, in a separate terminal run:
 ```
