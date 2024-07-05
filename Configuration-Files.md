@@ -1,6 +1,6 @@
-# Configuration Guide
-## Teleoperation Configuration
-### Parameters
+
+# Teleoperation Configuration
+## Parameters
 
 - **`require_enable_button`** (bool, default: true)
   - Whether to require the enable button for enabling movement.
@@ -35,8 +35,8 @@
   - Scale to apply to the joystick angular axis.
     - `scale_angular.yaw` (double, default: 0.5)
 
-## Controller Limits Configuration
-### Parameters
+# Controller Limits Configuration
+## Parameters
 
 - **`publish_rate`** (double, default: 50.0)
   - Frequency (in Hz) at which the odometry is published. Used for both tf and odom.
