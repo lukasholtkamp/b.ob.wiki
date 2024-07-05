@@ -1,4 +1,4 @@
-## Running simulation
+# Running simulation
 On your laptop terminal run:
 ```
 cd b.ob/src/bob
@@ -13,13 +13,16 @@ source install/setup.bash
 ```
 ros2 launch bob_simulation launch_sim.launch.py
 ```
-## Rviz
+# Rviz
 If you want to view sensor data on Rviz, in a separate terminal run:
 ```
 rviz2 -d $(colcon_cd bob && pwd)/config/view_bot.rviz
 ``` 
 
-## Controlling robot
+# Gazebo
+## Build a world
+
+# Controlling robot
 Make sure you have teleop-twist- keyboard installed
 ```
 sudo apt-get install ros-humble-teleop-twist-keyboard
@@ -30,3 +33,6 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 ```
 This terminal has to be selected for the commands to be transferred through to the robot
 
+
+# Ped Sim
+# Building a scenario
