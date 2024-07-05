@@ -181,7 +181,7 @@ trust YOUR_MAC_ADRESS
 * Now the Gamepad is fully connected and connects automatically at the next start
 * Leave the Bluetooth-Tool with Ctrl-D
 
-## Running the Joy Node:
+## Running the Joy Node
 
 
 Good examples:
