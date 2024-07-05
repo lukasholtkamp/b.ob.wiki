@@ -25,10 +25,10 @@ Status: 09.04.2024
 
 # Doxygen
 ## Generating website
-´´´
+```
 cd b.ob/docs
 doxygen dconfig
-´´´
+```
 
 # Raspberry Pi (Rpi)
 ## Enable ssh on Rpi
