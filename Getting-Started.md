@@ -14,6 +14,8 @@ Bob, the Bertrandt office bot, is here to make your office life easier. Designed
 
 Before getting into the software details of Bob, you can explore the hardware components built into Bob by visiting this link: [Hardware Components](https://github.com/lukasholtkamp/b.ob/wiki/Requirements). Additionally, you can see how these components are wired together in the wiring diagram by clicking on this link: [Wiring Diagram](https://github.com/lukasholtkamp/b.ob/wiki/Hardware-Documentation).
 
+***
+
 # Setup and Tutorials
 
 ## Linux
@@ -100,6 +102,7 @@ In addition, you can download the following extensions:
 - Python Extension Pack
 - ROS Extension
 - Remote - SSH Extension
+- GitLens — Git supercharged
 
 ## ROS2
 
