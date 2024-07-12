@@ -24,6 +24,8 @@ The following components were used to build B.ob.
 
 Sabrent 4-Port USB 3.0 Hub
 
+***
+
 # Rpi Software
 ## Operating System 
 Linux Ubuuntu 22.04
