@@ -18,8 +18,11 @@ The following components were used to build B.ob.
 | Buck converter LM2596S     | [LM2596_datasheet.pdf](https://github.com/user-attachments/files/15509898/LM2596_datasheet.pdf) |
 | 2x MOSFET, N-Kanal     | [IRFD210_IR_datasheer.pdf](https://github.com/user-attachments/files/15509974/IRFD210_IR_datasheer.pdf) |
 | Metal film resistors     | [MFLR_datasheet.pdf](https://github.com/user-attachments/files/15510099/MFLR_datasheet.pdf) |
+| Sabrent 4-Port USB 3.0 Hub  |-|
 | RPLIDAR A1 360°     | [RPLIDAR A1_datasheet.pdf](https://github.com/user-attachments/files/15544210/RPLIDAR.A1_datasheet.pdf) <br> [RPLIDAR A1_usermanual.pdf](https://github.com/user-attachments/files/15544214/RPLIDAR.A1_usermanual.pdf)|
 | MPU6050 board   | [MPU605_datasheet.pdf](https://github.com/user-attachments/files/15818556/MPU605_datasheet.pdf) |
+
+Sabrent 4-Port USB 3.0 Hub
 
 # Rpi Software
 ## Operating System 
