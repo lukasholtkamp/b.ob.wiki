@@ -83,15 +83,22 @@ In this configuration, the MOSFET acts as a switch controlled by the controller 
 Here is a simulation circuit: [Simulation Link](https://tinyurl.com/27yhb4qm).
 You can also try toggling the LEFT - RIGHT_F/R between 3.3V and 0V to observe the output voltage at M_LEFT - M_RIGHT_F/R.
 <br> <br>
+
+***
+
 # Emergency Button
 - The emergency stop switch must be quickly accessible.
 - The emergency stop switch must switch off all actuators on the hardware side.
 - The emergency stop circuit must be implemented as normally closed.
 
+***
+
 # Battery
 - The battery must not be short-circuited under any circumstances.
 - The battery voltage per cell must be greater than 3.3V and smaller than 4.2V.
 - The Battery should not be stored on 4.2V (100%) over a longer period, for better battery health.
+
+***
 
 # LIDAR
 
@@ -121,6 +128,8 @@ The RPLIDAR A1 by SLAMTEC is a compact 360° LiDAR with a range of 0.15 - 12 met
 </table>
 
 <br>
+
+***
 
 # IMU
 
