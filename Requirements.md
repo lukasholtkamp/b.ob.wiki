@@ -22,8 +22,6 @@ The following components were used to build B.ob.
 | RPLIDAR A1 360°     | [RPLIDAR A1_datasheet.pdf](https://github.com/user-attachments/files/15544210/RPLIDAR.A1_datasheet.pdf) <br> [RPLIDAR A1_usermanual.pdf](https://github.com/user-attachments/files/15544214/RPLIDAR.A1_usermanual.pdf)|
 | MPU6050 board   | [MPU605_datasheet.pdf](https://github.com/user-attachments/files/15818556/MPU605_datasheet.pdf) |
 
-Sabrent 4-Port USB 3.0 Hub
-
 ***
 
 # Rpi Software
@@ -51,6 +49,8 @@ Linux Ubuuntu 22.04
 * ros-humble-robot-localization
 * ros-humble-twist-mux
 * ros-humble-gazebo-ros2-control
+* ros-humble-rplidar-ros 
+* ros-humble-control-toolbox
 
 ## GPIO
 To use gpio pins, you need to install pigpio
@@ -116,6 +116,7 @@ sudo apt-get install ros-humble-slam-toolbox -y
 sudo apt-get install ros-humble-navigation2 ros-humble-nav2-bringup -y
 sudo apt-get install ros-humble-robot-localization -y
 sudo apt-get install ros-humble-twist-mux -y
+sudo apt-get install ros-humble-control-toolbox -y
 
 # pigpiod
 cd ~
