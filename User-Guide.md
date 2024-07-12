@@ -21,6 +21,8 @@
 
 Source: [https://www.ebgames.com.au/product/xbox-series-x/267808-xbox-wireless-controller-carbon-black](https://www.ebgames.com.au/product/xbox-series-x/267808-xbox-wireless-controller-carbon-black)
 
+***
+
 # Basic Driving
 
 **To drive in basic mode, press Button "X":**
@@ -74,6 +76,8 @@ You can also test if the components for basic driving, such as both motor driver
 2. **Release the Emergency Button and monitor the screen until you read "Test Finished".**
 
 If all these tests are successfully completed, then the motor drivers and the alarm are working correctly.
+
+***
 
 # Assisted Driving
 
