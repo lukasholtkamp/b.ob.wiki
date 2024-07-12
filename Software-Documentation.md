@@ -23,12 +23,16 @@ Status: 09.04.2024
 * Rplidar Composition Node:
   * This Node gets the lidar information and publishes it on the /scan topic
 
+***
+
 # Doxygen
 ## Generating website
 ```
 cd b.ob/docs
 doxygen dconfig
 ```
+
+***
 
 # Raspberry Pi (Rpi)
 ## Enable ssh on Rpi
@@ -122,6 +126,8 @@ Add a new start up program called start_up with the command
 gnome-terminal -- .start_up.sh
 ```
 
+***
+
 # Gamepad
 
 - The Xbox gamepad is to be used as a manual input device.
@@ -180,6 +186,89 @@ trust YOUR_MAC_ADRESS
 ```
 * Now the Gamepad is fully connected and connects automatically at the next start
 * Leave the Bluetooth-Tool with Ctrl-D
+
+
+***
+
+# IMU
+
+After connecting the IMU with the Raspberry Pi 4 as shown in the [Hardware Documentation](https://github.com/lukasholtkamp/b.ob/wiki/Hardware-Documentation), we need to perform some steps to check if the IMU is connected and working successfully.
+<br> <br>
+
+### IMU Connection:
+To detect if the IMU is connected:
+
+- Run 
+```
+ls /dev/i2c-*
+```
+ and you should see `/dev/i2c-1`.
+- The address of the IMU is 0x68, so when you run 
+```
+sudo i2cdetect -y 1
+```
+you should see it listed.
+- Run 
+```
+sudo i2cdetect -l
+```
+ if you have more than one I2C device.
+<br> <br> <br> <br>
+### IMU Calibration:
+Before we start with the calibration, there are some packages that need to be installed:
+
+```
+sudo apt install python3-smbus
+sudo apt-get install ros-humble-imu-tools  # for the rviz_imu_plugin
+```
+Then, after you compile the code with:
+```
+colcon build --merge-install --allow-overriding teleop_twist_joy
+```
+In the b.ob directory, type:
+```
+source install/setup.bash
+```
+Then you will be able to run the calibration codes:
+<br> <br>
+
+* To calculate the offsets, run:
+```
+ros2 run bob_bringup mpu6050_offsets
+```
+Copy the values and paste them into `mpu6050_lib.h`.
+<br> <br>
+
+* To calculate the covariances, run:
+```
+ros2 run bob_bringup mpu6050_covariances
+```
+Copy the values and paste them into `bob.controllers.yaml`.
+<br> <br> <br> <br>
+
+### IMU Testing
+To check if the IMU is working, compile the code again:
+```
+colcon build --merge-install --allow-overriding teleop_twist_joy
+```
+Then launch the `diffbot.launch.py`:
+```
+ros2 launch bob_bringup diffbot.launch.py
+```
+After launching, open RViz by typing 
+```
+rviz2
+```
+, and add the robot model. You should be able to see:<br>
+> rviz_imu_plugin<br>
+>   |_ imu<br>
+>   |_ Mag<br>
+
+Add the imu and select the `imu_broadcaster/imu` topic.
+
+After that, the transform for the IMU plugin will be displayed. As soon as Bob (and thus the IMU) is moved, it will also move in RViz.
+
+
 
 ## Running the Joy Node
 
