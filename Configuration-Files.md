@@ -119,8 +119,14 @@
 - **`velocity_rolling_window_size`** (int, default: 10)
   - The number of velocity samples to average together to compute the odometry twist.linear.x and twist.angular.z velocities.
 
+***
+
 # Slam
 
+***
+
 # AMCL
+
+***
 
 # Nav2
