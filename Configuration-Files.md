@@ -35,6 +35,8 @@
   - Scale to apply to the joystick angular axis.
     - `scale_angular.yaw` (double, default: 0.5)
 
+***
+
 # Controller Limits Configuration
 ## Parameters
 
