@@ -1,3 +1,26 @@
-A differential drive robot is controlled using ROS2 Humble running on a Raspberry Pi 4 (running Ubuntu server 22.04). The vehicle is equipped with a Raspberry Pi camera for visual feedback and an RPlidar A1 sensor used for Simultaneous Localization and Mapping (SLAM), autonomous navigation and obstacle avoidance. Additionally, an MPU6050 inertial measurement unit (IMU) is employed by the robot_localization package on the robot, to fuse IMU sensor data and the wheel encoders data, using an Extended Kalman Filter (EKF) node, to provide more accurate robot odometry estimates.
+# Welcome to B.OB's Wiki
+B.OB is a differential drive robot which is controlled using ROS2 Humble running on a Raspberry Pi 4. 
 
-Hardware components are written for the Waveshare Motor Driver HAT and MPU6050 sensor to be accessed by the ros2_control differential drive controller and Imu sensor broadcaster respectively, via the ros2_control resource manager.
+## Current status
+B.OB currently has 2 driving modes, Basic and Assisted. 
+* Basic Driving is teleoperation via a controller using no extra sensors.
+* Assisted Driving uses sensors to enhance the capabilities of bob such as:
+  * Mapping with SLAM using Lidar
+  * Lateral controller using the IMU
+  * Localization by fusing the IMU sensor and wheel encoders via an Extended Kalman Filter(EKF).
+
+# [Configuration Files](https://github.com/lukasholtkamp/b.ob/wiki/Configuration-Files)
+
+# [Documentation Guidelines](https://github.com/lukasholtkamp/b.ob/wiki/Documentation-Guidelines)
+
+[Getting Started](https://github.com/lukasholtkamp/b.ob/wiki/Getting-Started)
+
+[Hardware Documentation](https://github.com/lukasholtkamp/b.ob/wiki/Hardware-Documentation)
+
+[Requirements](https://github.com/lukasholtkamp/b.ob/wiki/Requirements)
+
+[Simulation](https://github.com/lukasholtkamp/b.ob/wiki/Simulation)
+
+[Software Documentation](https://github.com/lukasholtkamp/b.ob/wiki/Software-Documentation)
+
+[User Guide](https://github.com/lukasholtkamp/b.ob/wiki/User-Guide)
