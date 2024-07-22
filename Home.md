@@ -10,17 +10,25 @@ B.OB currently has 2 driving modes, Basic and Assisted.
   * Localization by fusing the IMU sensor and wheel encoders via an Extended Kalman Filter(EKF).
 
 ## [Configuration Files](https://github.com/lukasholtkamp/b.ob/wiki/Configuration-Files)
+Here you will find links and explanations to the different parameter files we use and how to tune them.
 
 ## [Documentation Guidelines](https://github.com/lukasholtkamp/b.ob/wiki/Documentation-Guidelines)
+Here you will find our guidelines for maintaining good quality code, our folder structure and other details pertaining to documentation.
 
 ## [Getting Started](https://github.com/lukasholtkamp/b.ob/wiki/Getting-Started)
+Here is a section to help new members onboard in terms of recommended software and tutorials to watch.
 
 ## [Hardware Documentation](https://github.com/lukasholtkamp/b.ob/wiki/Hardware-Documentation)
+Here we have all the different wiring diagrams as well technical specifications.
 
 ## [Requirements](https://github.com/lukasholtkamp/b.ob/wiki/Requirements)
+Here are where the links and pdfs to the various datasheets can be found. Also the software packages which needed to be downloaded on the raspberry pi.
 
 ## [Simulation](https://github.com/lukasholtkamp/b.ob/wiki/Simulation)
+Here are the guides for how to use the gazebo simulation.
 
 ## [Software Documentation](https://github.com/lukasholtkamp/b.ob/wiki/Software-Documentation)
+Here we document all processes of the Software from explaining the ROS node graphs and setting up certain functions on the Rpi4 to calibrating and connecting other hardware.
 
 ## [User Guide](https://github.com/lukasholtkamp/b.ob/wiki/User-Guide)
+Here you find quick start guides and explanations for running various algorithms on B.OB
