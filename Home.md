@@ -9,18 +9,18 @@ B.OB currently has 2 driving modes, Basic and Assisted.
   * Lateral controller using the IMU
   * Localization by fusing the IMU sensor and wheel encoders via an Extended Kalman Filter(EKF).
 
-# [Configuration Files](https://github.com/lukasholtkamp/b.ob/wiki/Configuration-Files)
+## [Configuration Files](https://github.com/lukasholtkamp/b.ob/wiki/Configuration-Files)
 
-# [Documentation Guidelines](https://github.com/lukasholtkamp/b.ob/wiki/Documentation-Guidelines)
+## [Documentation Guidelines](https://github.com/lukasholtkamp/b.ob/wiki/Documentation-Guidelines)
 
-[Getting Started](https://github.com/lukasholtkamp/b.ob/wiki/Getting-Started)
+## [Getting Started](https://github.com/lukasholtkamp/b.ob/wiki/Getting-Started)
 
-[Hardware Documentation](https://github.com/lukasholtkamp/b.ob/wiki/Hardware-Documentation)
+## [Hardware Documentation](https://github.com/lukasholtkamp/b.ob/wiki/Hardware-Documentation)
 
-[Requirements](https://github.com/lukasholtkamp/b.ob/wiki/Requirements)
+## [Requirements](https://github.com/lukasholtkamp/b.ob/wiki/Requirements)
 
-[Simulation](https://github.com/lukasholtkamp/b.ob/wiki/Simulation)
+## [Simulation](https://github.com/lukasholtkamp/b.ob/wiki/Simulation)
 
-[Software Documentation](https://github.com/lukasholtkamp/b.ob/wiki/Software-Documentation)
+## [Software Documentation](https://github.com/lukasholtkamp/b.ob/wiki/Software-Documentation)
 
-[User Guide](https://github.com/lukasholtkamp/b.ob/wiki/User-Guide)
+## [User Guide](https://github.com/lukasholtkamp/b.ob/wiki/User-Guide)
