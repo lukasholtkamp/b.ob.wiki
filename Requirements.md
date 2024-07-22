@@ -51,6 +51,12 @@ Linux Ubuuntu 22.04
 * ros-humble-gazebo-ros2-control
 * ros-humble-rplidar-ros 
 * ros-humble-control-toolbox
+* ros-humble-pcl-ros
+* ros-humble-visualization-msgs
+* ros-humble-perception-pcl
+* ros-humble-pcl-msgs
+* ros-humble-vision-opencv
+
 
 ## GPIO
 To use gpio pins, you need to install pigpio
@@ -117,6 +123,12 @@ sudo apt-get install ros-humble-navigation2 ros-humble-nav2-bringup -y
 sudo apt-get install ros-humble-robot-localization -y
 sudo apt-get install ros-humble-twist-mux -y
 sudo apt-get install ros-humble-control-toolbox -y
+sudo apt-get install ros-humble-pcl-ros -y
+sudo apt-get install ros-humble-visualization-msgs -y
+sudo apt-get install ros-humble-perception-pcl -y
+sudo apt-get install ros-humble-pcl-msgs -y
+sudo apt-get install ros-humble-vision-opencv -y
+
 
 # pigpiod
 cd ~
