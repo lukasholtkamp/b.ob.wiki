@@ -59,4 +59,4 @@ Parameter file location: [SLAM Parameter file](www)
 # AMCL Configuration
 Parameter file location: [AMCL Parameter file](www)
 ## Parameters
-Parameters: [AMCL Parameters](https://docs.nav2.org/configuration/packages/configuring-amcl.html)
+[AMCL Parameters](https://docs.nav2.org/configuration/packages/configuring-amcl.html)
