@@ -45,6 +45,17 @@ Parameter file location: [Ros2 Controllers Parameter file](www)
 [Ros2 Differential Drive Controller parameters](https://control.ros.org/humble/doc/ros2_controllers/diff_drive_controller/doc/userdoc.html)
 
 ***
+# Lidar Configuration
+Seeing that Bob has a pole attached to him, the scans which hit the pole needs to be filtered out. These parameters allow you to select which angles to filter out.
+Parameter file location: [Lidar Parameter file](www)
+## Parameters
+- **`min_angle`**
+  - minimum angle for the scan to exist.
+
+- **`max_angle`**
+  - maximum angle for the scan to exist
+
+***
 # PID Configuration
 Parameter file location: [PID Parameter file](www)
 ## Parameters
