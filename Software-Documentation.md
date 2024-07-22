@@ -110,7 +110,7 @@ source /opt/ros/humble/setup.bash
 
 cd b.ob
 
-colcon build --merge-install --allow-overriding teleop_twist_joy
+colcon build
 
 source install/setup.bash
 
@@ -155,6 +155,20 @@ gnome-terminal -- .start_up.sh
 | LSB       | 13      ||    
 | RSB       | 14      ||
 
+#### PS3 Controller
+
+| Button  | Number|| Axes | Number |
+|-------------|------------|------------|-------------|------------|
+| A         |        || LSB-X      |           |
+| B         |        || LSB-Y      |           |
+| X         |        || RSB-X      |           | 
+| Y         |        || RSB-Y      |           |
+| LB        |        || RT         |           |
+| RB        |        || LT         |           |
+| View      |       || D-Pad-X    |           |
+| Menu      |       || D-Pad-Y    |           |   
+| LSB       |       ||    
+| RSB       |       ||
 
 ## Connecting the Gamepad to the Pi
 When the Gamepad not connect automatically to the Robot, follow the following steps:
@@ -223,7 +237,7 @@ sudo apt-get install ros-humble-imu-tools  # for the rviz_imu_plugin
 ```
 Then, after you compile the code with:
 ```
-colcon build --merge-install --allow-overriding teleop_twist_joy
+colcon build
 ```
 In the b.ob directory, type:
 ```
@@ -249,7 +263,7 @@ Copy the values and paste them into `bob.controllers.yaml`.
 ## IMU Testing
 To check if the IMU is working, compile the code again:
 ```
-colcon build --merge-install --allow-overriding teleop_twist_joy
+colcon build
 ```
 Then launch the `diffbot.launch.py`:
 ```
