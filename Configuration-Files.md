@@ -47,6 +47,7 @@ Parameter file location: [Ros2 Controllers Parameter file](www)
 ***
 # Lidar Configuration
 Seeing that Bob has a pole attached to him, the scans which hit the pole needs to be filtered out. These parameters allow you to select which angles to filter out.
+
 Parameter file location: [Lidar Parameter file](www)
 ## Parameters
 - **`min_angle`**
