@@ -32,3 +32,4 @@ Here we document all processes of the Software from explaining the ROS node grap
 
 ## [User Guide](https://github.com/lukasholtkamp/b.ob/wiki/User-Guide)
 Here you find quick start guides and explanations for running various algorithms on B.OB
+
