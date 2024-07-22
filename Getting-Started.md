@@ -121,6 +121,7 @@ Additionally, if you prefer learning ROS concepts in C++, you can watch this vid
 
 After understanding the basics, you can explore more tutorials on topics like turtlesim, services, and clients in the [ROS Documentation](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries.html).
 
+For understanding the mobile robotics side of ROS2, this playlist is good [Articulated Robotics ROS2 playlist](https://youtube.com/playlist?list=PLunhqkrRNRhYAffV8JDiFOatQXuU-NnxT&si=38964cjQPmbcl79C)
 
 ## Fritzing 
 
