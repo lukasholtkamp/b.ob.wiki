@@ -1,7 +1,7 @@
 
 # Teleoperation Configuration
 
-Parameter file location:
+Parameter file location: [Remote Controller Parameter file](https://github.com/lukasholtkamp/b.ob/blob/base/src/bob_teleop/config/xbox.config.yaml)
 
 ## Parameters
 - **`require_enable_button`** (bool, default: true)
@@ -40,23 +40,23 @@ Parameter file location:
 ***
 
 # Controller Limits Configuration
-Parameter file location:
+Parameter file location: [Ros2 Controllers Parameter file](www)
 ## Parameters 
 [Ros2 Differential Drive Controller parameters](https://control.ros.org/humble/doc/ros2_controllers/diff_drive_controller/doc/userdoc.html)
 
 ***
 # PID Configuration
-Parameter file location:
+Parameter file location: [PID Parameter file](www)
 ## Parameters
 
 ***
 # SLAM Configuration
-Parameter file location:
+Parameter file location: [SLAM Parameter file](www)
 ## Parameters
 [SLAM Parameters](https://github.com/SteveMacenski/slam_toolbox?tab=readme-ov-file#configuration)
 
 ***
 # AMCL Configuration
-Parameter file location:
+Parameter file location: [AMCL Parameter file](www)
 ## Parameters
 Parameters: [AMCL Parameters](https://docs.nav2.org/configuration/packages/configuring-amcl.html)
