@@ -1,7 +1,9 @@
 
 # Teleoperation Configuration
-## Parameters
 
+Parameter file location:
+
+## Parameters
 - **`require_enable_button`** (bool, default: true)
   - Whether to require the enable button for enabling movement.
 
@@ -38,13 +40,22 @@
 ***
 
 # Controller Limits Configuration
+Parameter file location:
+## Parameters 
 [Ros2 Differential Drive Controller parameters](https://control.ros.org/humble/doc/ros2_controllers/diff_drive_controller/doc/userdoc.html)
 
 ***
-# Slam
+# PID Configuration
+Parameter file location:
+## Parameters
 
 ***
-
-# AMCL
+# SLAM Configuration
+Parameter file location:
+## Parameters
+[SLAM Parameters](https://github.com/SteveMacenski/slam_toolbox?tab=readme-ov-file#configuration)
 
 ***
+# AMCL Configuration
+Parameter file location:
+Parameters: [AMCL Parameters](https://docs.nav2.org/configuration/packages/configuring-amcl.html)
