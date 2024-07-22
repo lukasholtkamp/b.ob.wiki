@@ -159,12 +159,12 @@ gnome-terminal -- .start_up.sh
 
 | Button  | Number|| Axes | Number |
 |-------------|------------|------------|-------------|------------|
-| A         |        || LSB-X      |           |
-| B         |        || LSB-Y      |           |
-| X         |        || RSB-X      |           | 
-| Y         |        || RSB-Y      |           |
-| LB        |        || RT         |           |
-| RB        |        || LT         |           |
+| x         |        || LSB-X      |           |
+| o         |        || LSB-Y      |           |
+| □          |        || RSB-X      |           | 
+| △         |        || RSB-Y      |           |
+| R1        |        || R2         |           |
+| L1        |        || L2         |           |
 | View      |       || D-Pad-X    |           |
 | Menu      |       || D-Pad-Y    |           |   
 | LSB       |       ||    
