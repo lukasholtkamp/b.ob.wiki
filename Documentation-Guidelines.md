@@ -28,11 +28,11 @@ doxygen dconfig
 * bob_bringup: Contains launch files to call the needed nodes to run bob and configuration files to change driving behaviour.
 * bob_description: Contains the URDF description files for bob and ros2 control.
 * bob_teleop: Contains configuration and launch files used to enable joystick control of bob.
-* bob_lidar: 
-* bob_simulation: 
-* bob_slam: 
-* bob_test: 
-* bob_pid: 
+* bob_lidar: Contains configuration and launch files used for the Lidar.
+* bob_simulation: Contains launch files, Gazebo worlds and configurations files needed for the Simulation.
+* bob_slam: Contains configuration, launch files and the saved maps captured from running SLAM.
+* bob_test: Contains the launch file for running the driving functions of bob.
+* bob_pid: Contains configuration files for the lateral controller used in assisted driving.
 
 Note: [Folder structure reference](https://automaticaddison.com/naming-and-organizing-packages-in-large-ros-2-projects/)
 
