@@ -85,3 +85,10 @@ If all these tests are successfully completed, then the motor drivers and the al
 
 In Assisted Driving mode, Bob is more aware of the environment around him. For this, sensors and controllers are used in addition to the IMU, such as LIDAR, radar, camera, and a PID controller. This mode allows Bob to drive more safely and efficiently, adapting to changes in the environment and avoiding obstacles.
 
+# SLAM
+
+***
+
+# AMCL
+
+***
