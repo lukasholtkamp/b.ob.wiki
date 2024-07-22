@@ -60,6 +60,26 @@ Parameter file location: [Lidar Parameter file](www)
 # PID Configuration
 Parameter file location: [PID Parameter file](www)
 ## Parameters
+- **`Kp`**
+  - Proportional gain constant.
+
+- **`Ki`**
+  - Integral gain constant.
+
+- **`Kd`**
+  - Differential gain constant.
+
+- **`min_output`**
+  - minimum output limiter.
+
+- **`max_output`**
+  - maximum output limiter.
+
+- **`min_sum`**
+  - minimum integral sum.
+
+- **`max_sum`**
+  - maximum integral sum.
 
 ***
 # SLAM Configuration
