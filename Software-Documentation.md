@@ -195,7 +195,7 @@ trust YOUR_MAC_ADRESS
 After connecting the IMU with the Raspberry Pi 4 as shown in the [Hardware Documentation](https://github.com/lukasholtkamp/b.ob/wiki/Hardware-Documentation), we need to perform some steps to check if the IMU is connected and working successfully.
 <br> <br>
 
-### IMU Connection:
+## IMU Connection
 To detect if the IMU is connected:
 
 - Run 
@@ -214,7 +214,7 @@ sudo i2cdetect -l
 ```
  if you have more than one I2C device.
 <br> <br> <br> <br>
-### IMU Calibration:
+## IMU Calibration
 Before we start with the calibration, there are some packages that need to be installed:
 
 ```
@@ -246,7 +246,7 @@ ros2 run bob_bringup mpu6050_covariances
 Copy the values and paste them into `bob.controllers.yaml`.
 <br> <br> <br> <br>
 
-### IMU Testing
+## IMU Testing
 To check if the IMU is working, compile the code again:
 ```
 colcon build --merge-install --allow-overriding teleop_twist_joy
