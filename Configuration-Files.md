@@ -51,10 +51,10 @@ Seeing that Bob has a pole attached to him, the scans which hit the pole needs t
 Parameter file location: [Lidar Parameter file](www)
 ## Parameters
 - **`min_angle`**
-  - minimum angle for the scan to exist.
+  - minimum angle in degrees for the scan to exist.
 
 - **`max_angle`**
-  - maximum angle for the scan to exist
+  - maximum angle in degrees for the scan to exist
 
 ***
 # PID Configuration
