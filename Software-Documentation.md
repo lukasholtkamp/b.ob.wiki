@@ -35,6 +35,15 @@ doxygen dconfig
 ***
 
 # Raspberry Pi (Rpi)
+## Rpi 3 as Hotspot
+Sometimes you may have issues reading the topics from the Rpi on your own PC.
+To solve this we used a Rpi3 as a hotspot.
+
+[This tutorial](https://www.youtube.com/watch?v=XgcDipALFOc) shows how to set up the Rpi3 as hotspot.
+
+Your own PC must be connected to Ethernet to get internet access and the wifi must be connected to the Rpi3 hotspot.
+The Rpi of the robot must also be connected to the Rpi3 hotspot to be able to send the topics over that network.
+
 ## Enable ssh on Rpi
 with Rpi connected to a display, type in a terminal
 ```
