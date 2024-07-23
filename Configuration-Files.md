@@ -82,6 +82,11 @@ Parameter file location: [PID Parameter file](www)
   - maximum integral sum.
 
 ***
+EKF Localization Configuration
+Parameter file location: [EKF Localisation Parameter file](www)
+## Parameters
+[EKF Localisation Parameters](https://github.com/cra-ros-pkg/robot_localization/blob/ros2/params/ekf.yaml)
+***
 # SLAM Configuration
 Parameter file location: [SLAM Parameter file](www)
 ## Parameters
