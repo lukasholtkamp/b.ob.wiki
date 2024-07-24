@@ -186,8 +186,6 @@ gnome-terminal -- .start_up.sh
 | LSB        |      11 ||
 | RSB       |      12 ||
 
-17
-
 ## Connecting the Gamepad to the Pi
 When the Gamepad not connect automatically to the Robot, follow the following steps:
 * Open a Terminal on the Pi
