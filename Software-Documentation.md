@@ -1,6 +1,6 @@
  
 This article lists the most necessary software that need to be met.  
-Status: 09.04.2024  
+Status: 24.07.2024  
 
 # RQT graph
 ![Screenshot from 2024-06-05 08-54-47](https://github.com/lukasholtkamp/b.ob/assets/138714463/f5a53510-31aa-4fcb-bdd7-a99b880f8d7d)
@@ -168,16 +168,25 @@ gnome-terminal -- .start_up.sh
 
 | Button  | Number|| Axes | Number |
 |-------------|------------|------------|-------------|------------|
-| x         |        || LSB-X      |           |
-| o         |        || LSB-Y      |           |
-| □          |        || RSB-X      |           | 
-| △         |        || RSB-Y      |           |
-| R1        |        || R2         |           |
-| L1        |        || L2         |           |
-| View      |       || D-Pad-X    |           |
-| Menu      |       || D-Pad-Y    |           |   
-| LSB       |       ||    
-| RSB       |       ||
+| x         |     0   || LSB-X      |       0    |
+| o         |     1   || LSB-Y      |        1   |
+| □          |     3   || RSB-X      |       3    | 
+| △         |      2  || RSB-Y      |         4  |
+| R1        |      5  || R2         |       5    |
+| L1        |      4  || L2         |        2   |
+| R2        |      7  ||
+| L2        |      6  || 
+| Up      |      13 || 
+| Down      |      14 ||   
+| Left       |     15  ||    
+| Right       |      16 ||
+| Select       |      8 ||
+| Start       |      9 ||
+| On       |      10 ||
+| LSB        |      11 ||
+| RSB       |      12 ||
+
+17
 
 ## Connecting the Gamepad to the Pi
 When the Gamepad not connect automatically to the Robot, follow the following steps:
