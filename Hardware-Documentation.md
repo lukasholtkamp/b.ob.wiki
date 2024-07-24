@@ -1,5 +1,5 @@
 This article lists the diagrams and tables needed for wiring up bob.
-Status: 27.07.2024 
+Status: 24.07.2024 
 
 # Wiring Diagram
 
