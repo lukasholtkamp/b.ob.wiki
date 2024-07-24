@@ -50,8 +50,11 @@ To learn how to create a URDF file for B.Ob, watch the following tutorial video:
 # Rviz
 If you want to view sensor data on Rviz, in a separate terminal run:
 ```
-rviz2 -d $(colcon_cd bob && pwd)/config/view_bot.rviz
+rviz2
 ``` 
+
+## Displaying topics
+TBD 
 
 ***
 
