@@ -21,6 +21,8 @@ The following components were used to build B.ob.
 | Sabrent 4-Port USB 3.0 Hub  |-|
 | RPLIDAR A1 360°     | [RPLIDAR A1_datasheet.pdf](https://github.com/user-attachments/files/15544210/RPLIDAR.A1_datasheet.pdf) <br> [RPLIDAR A1_usermanual.pdf](https://github.com/user-attachments/files/15544214/RPLIDAR.A1_usermanual.pdf)|
 | MPU6050 board   | [MPU605_datasheet.pdf](https://github.com/user-attachments/files/15818556/MPU605_datasheet.pdf) |
+| MMwave S3KM1110 Radar | [MMwave_S3KM1110_datasheet.pdf](https://github.com/user-attachments/files/16360684/MMwave_S3KM1110_datasheet.pdf) |
+
 
 ***
 
