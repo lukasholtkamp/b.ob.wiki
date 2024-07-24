@@ -13,7 +13,7 @@ B.OB currently has 2 driving modes, Basic and Assisted.
 Autonomous driving is the next goal for B.ob.
 ![Autonomous_navigation](https://github.com/user-attachments/assets/7756cd2e-c514-40a8-bd17-661a63059be5)
 
-(This is all done through the simulation)
+Note: This video is done purely in simulation
 
 ## [Configuration Files](https://github.com/lukasholtkamp/b.ob/wiki/Configuration-Files)
 Here you will find links and explanations to the different parameter files we use and how to tune them.
