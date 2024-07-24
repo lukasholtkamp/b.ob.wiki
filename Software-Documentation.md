@@ -3,7 +3,9 @@ This article lists the most necessary software that need to be met.
 Status: 24.07.2024  
 
 # RQT graph
-![Screenshot from 2024-06-05 08-54-47](https://github.com/lukasholtkamp/b.ob/assets/138714463/f5a53510-31aa-4fcb-bdd7-a99b880f8d7d)
+## Drive Selection Mode
+![rosgraph_Drive_Selection](https://github.com/user-attachments/assets/d6f1fdbe-ec89-42de-bce6-0ca7e1d1e9c3)
+
 * Joy Node:
   * This publishes what buttons and axes are being pressed/moved.
 * Drive Selection Node
@@ -23,11 +25,22 @@ Status: 24.07.2024
 * Rplidar Composition Node:
   * This Node gets the lidar information and publishes it on the /scan topic
 
+## Basic Driving Mode
+![rosgraph_Basic_Driving](https://github.com/user-attachments/assets/19a248fc-81ac-4c78-8ae5-033f7350d554)
+
+## Assisted Driving Mode
+![rosgraph_Assisted_Driving](https://github.com/user-attachments/assets/a151c314-9242-460b-af38-168ffa229553)
+
+## SLAM
+![rosgraph_SLAM](https://github.com/user-attachments/assets/79c3263b-1cc3-4acc-b57f-afd24c301371)
+
+
 ***
 
 # Doxygen
 ## Generating website
 ```
+
 cd b.ob/docs
 doxygen dconfig
 ```
