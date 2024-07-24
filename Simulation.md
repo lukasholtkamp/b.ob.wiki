@@ -61,7 +61,7 @@ rviz2 -d $(colcon_cd bob && pwd)/config/view_bot.rviz
 
 To build a new world in Gazebo, follow these steps:
 
-1. Open your terminal and type:
+#### 1. Open your terminal and type:
     ```sh
     gazebo
     ```
@@ -69,27 +69,27 @@ To build a new world in Gazebo, follow these steps:
    ![1](https://github.com/user-attachments/assets/599f5b72-e6cb-4014-9abc-f8e6aad37f97)
 
 
-2. To add objects and create your own world, go to the "Insert" tab.
+#### 2. To add objects and create your own world, go to the "Insert" tab.
 
    ![2](https://github.com/user-attachments/assets/b0646780-dd2e-42c4-a509-eacb980a7f4d)
 
 
-3. You can add objects using the symbols where the green circle is located. To change the position, orientation, etc., use the symbols in the red circle.
+#### 3. You can add objects using the symbols where the green circle is located. To change the position, orientation, etc., use the symbols in the red circle.
    ![3](https://github.com/user-attachments/assets/0e3875ed-7a8a-423c-a8f4-df9f4ce44281)
 
 
-4. After creating your world, press `Ctrl + Shift + S` and save your world with a `.world` file extension (e.g., `my_world.world`).
+#### 4. After creating your world, press `Ctrl + Shift + S` and save your world with a `.world` file extension (e.g., `my_world.world`).
    ![4](https://github.com/user-attachments/assets/d8bfc356-fabf-4207-8d17-4de83c17eb5f)
 
-5. If you want to respawn B.Ob in your world, move your saved world file to the `bob_simulation/worlds/` directory.
+#### 5. If you want to respawn B.Ob in your world, move your saved world file to the `bob_simulation/worlds/` directory.
 
-6. Edit the `launch_sim.launch.py` file in this directory and update the `world_filename` variable with the name of your world. For example:
+#### 6. Edit the `launch_sim.launch.py` file in this directory and update the `world_filename` variable with the name of your world. For example:
     ```python
     world_filename = "my_world.world"
     ```
    ![5](https://github.com/user-attachments/assets/09dea488-ff22-4420-9e22-2b0faa0a3a76)
 
-7. Then run
+#### 7. Then run
     ```sh
     colcon build
     source install/setup.bash
