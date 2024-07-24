@@ -88,25 +88,25 @@ In Assisted Driving mode, Bob is more aware of the environment around him. For t
 # SLAM
 Since SLAM is a CPU intensive algorithm, it is best to run it on your own local PC. Ensure you have [ros2 installed](https://github.com/lukasholtkamp/b.ob/wiki/Getting-Started#ros2) on your own PC.
 For this, you need to make sure you have access to the nodes which are running on the Rpi. If both your PC and the Rpi are connected to the same network, when using the command:
-´´´
+```
 ros2 topic list
-´´´
+```
 you will see all the same topics as the Rpi. If this is not the case, consider using [this guide](https://github.com/lukasholtkamp/b.ob/wiki/Software-Documentation#rpi-3-as-hotspot) to use a different Rpi as a hotspot.
 
 First step is to clone the repository:
-´´´
+```
 git clone https://github.com/lukasholtkamp/b.ob.git
 cd b.ob
-´´´
+```
 Once this is cloned and you are in the directory, compile and source the code:
-´´´
+```
 colcon build
 source install/setup.bash
-´´´
+```
 You can now run the launch file for SLAM,
-´´´
+```
 ros2 launch bob_slam online_async_launch.py
-´´´
+```
 Once the robot model has loaded in Rviz, you can tick the LaserScan and Map options in Rviz.
 ![Screenshot from 2024-07-24 10-38-57](https://github.com/user-attachments/assets/ce76a6c6-65e2-40a3-ab15-66f8737709d3)
 ***
