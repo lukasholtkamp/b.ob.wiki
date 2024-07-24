@@ -105,20 +105,6 @@ to respawn B.ob in your world
  
 ***
 
-# Controlling robot
-Make sure you have teleop-twist- keyboard installed
-```
-sudo apt-get install ros-humble-teleop-twist-keyboard
-```
-to move the robot, run:
-```
-ros2 run teleop_twist_keyboard teleop_twist_keyboard
-```
-This terminal has to be selected for the commands to be transferred through to the robot
-
-
-***
-
 # Ped Sim
 TBD
 ***
