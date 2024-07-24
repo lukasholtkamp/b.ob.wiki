@@ -1,17 +1,37 @@
-# Running simulation
-On your laptop terminal run:
-```
-cd b.ob/src/bob
-```
-Then run:
-```
-bash run_sim.sh
-```
-```
-source install/setup.bash
-```
+## Running the Simulation
+
+To run the simulation on your laptop, follow these steps:
+
+1. Open your terminal and navigate to the `b.ob` folder:
+    ```sh
+    cd b.ob/
+    ```
+
+2.  Change `/path/to/your` to your own path. For example:`/home/bertrandt/b.ob/src/map2gazebo/models/`<br>Then, execute the following commands:
+    ```sh
+    git checkout Simulation-base
+    colcon build
+
+    export GAZEBO_MODEL_PATH=/home/path/to/your/b.ob/src/map2gazebo/models/
+    export GAZEBO_MODEL_PATH=$GAZEBO_MODEL_PATH:/home/path/to/your/b.ob/src/pedsim/pedsim_gazebo_plugin/models
+    export GAZEBO_RESOURCE_PATH=$GAZEBO_RESOURCE_PATH:/home/path/to/your/b.ob/src/pedsim/pedsim_gazebo_plugin/worlds
+    export GAZEBO_PLUGIN_PATH=$GAZEBO_PLUGIN_PATH:/home/path/to/your/b.ob/src/pedsim/pedsim_gazebo_plugin/src
+
+    source /usr/share/gazebo/setup.sh
+
+    source install/setup.bash
+    ```
+
+You can run the simulation in two modes:
+
+### With Static Obstacles
 ```
 ros2 launch bob_simulation launch_sim.launch.py
+```
+
+### With Dynamic Obstacles
+```
+ros2 launch bob_simulation launch_sim_people.launch.py
 ```
 
 ***
@@ -37,6 +57,8 @@ rviz2 -d $(colcon_cd bob && pwd)/config/view_bot.rviz
 
 # Gazebo
 ## Build a world
+
+***
 
 # Controlling robot
 Make sure you have teleop-twist- keyboard installed
