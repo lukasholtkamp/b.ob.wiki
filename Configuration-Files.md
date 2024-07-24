@@ -40,7 +40,7 @@ Parameter file location: [Remote Controller Parameter file](https://github.com/l
 ***
 
 # Controller Limits Configuration
-Parameter file location: [Ros2 Controllers Parameter file](www)
+Parameter file location: [Ros2 Controllers Parameter file](https://github.com/lukasholtkamp/b.ob/blob/base/src/bob_bringup/config/bob_controllers.yaml)
 ## Parameters 
 [Ros2 Differential Drive Controller parameters](https://control.ros.org/humble/doc/ros2_controllers/diff_drive_controller/doc/userdoc.html)
 
@@ -48,7 +48,7 @@ Parameter file location: [Ros2 Controllers Parameter file](www)
 # Lidar Configuration
 Seeing that Bob has a pole attached to him, the scans which hit the pole needs to be filtered out. These parameters allow you to select which angles to filter out.
 
-Parameter file location: [Lidar Parameter file](www)
+Parameter file location: [Lidar Parameter file](https://github.com/lukasholtkamp/b.ob/blob/base/src/bob_lidar/config/lidar.yaml)
 ## Parameters
 - **`min_angle`**
   - minimum angle in degrees for the scan to exist.
@@ -58,7 +58,7 @@ Parameter file location: [Lidar Parameter file](www)
 
 ***
 # PID Configuration
-Parameter file location: [PID Parameter file](www)
+Parameter file location: [PID Parameter file](https://github.com/lukasholtkamp/b.ob/blob/base/src/bob_pid/config/pid_params.yaml)
 ## Parameters
 - **`Kp`**
   - Proportional gain constant.
@@ -83,17 +83,18 @@ Parameter file location: [PID Parameter file](www)
 
 ***
 # EKF Localization Configuration
-Parameter file location: [EKF Localisation Parameter file](www)
+Parameter file location: [EKF Localisation Parameter file](https://github.com/lukasholtkamp/b.ob/blob/base/src/bob_navigation/config/ekf.yaml)
 ## Parameters
 [EKF Localisation Parameters](https://github.com/cra-ros-pkg/robot_localization/blob/ros2/params/ekf.yaml)
 ***
 # SLAM Configuration
-Parameter file location: [SLAM Parameter file](www)
+Parameter file location: [SLAM Parameter file](https://github.com/lukasholtkamp/b.ob/blob/base/src/bob_slam/config/mapper_params_online_async.yaml)
 ## Parameters
 [SLAM Parameters](https://github.com/SteveMacenski/slam_toolbox?tab=readme-ov-file#configuration)
 
 ***
 # AMCL Configuration
+TBD
 Parameter file location: [AMCL Parameter file](www)
 ## Parameters
 [AMCL Parameters](https://docs.nav2.org/configuration/packages/configuring-amcl.html)
