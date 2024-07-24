@@ -26,6 +26,8 @@ For the detailed circuit diagram, click the link below:<br>
 | Right-PWM         | 32          |  GPIO 12        | Orange      |
 | SDA         | 3          |  GPIO 2        | Purple      |
 | SCL         | 4          |  GPIO 3        | Yellow      |
+| Tx         | 8          |  GPIO 14        | Pink      |
+| Rx         | 10          |  GPIO 15        | White      |
 
 | ![Rasberry-Pi-4_Pinout](https://github.com/lukasholtkamp/b.ob/assets/94400561/42cf8ead-288b-4bab-b721-64130baa1901) |
 |:--:|
@@ -172,15 +174,44 @@ The MPU6050 module integrates a MEMS 3-axis accelerometer and 3-axis gyroscope, 
 | 8          | Interrupt (INT)            | Interrupt pin to indicate that data is available for MCU to read            |
 
 
-# Radar
+***
 
-## S3KM1110 Pinout Configuration
+# Radar
+The HMMD-mmWave-Sensor is a human micro-motion sensor that uses FMCW technology to detect and identify moving, standing, and motionless human bodies. It supports configurable sensitivity for each range to improve anti-interference performance, making it ideal for AIoT scenarios such as Smart Home, Intelligent Security, Smart Business, and Intelligent Lights.
+
+<table style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <td style="padding-right: 60px; vertical-align: top;">
+      <strong>Hardware:</strong><br><br>
+      <ul>
+        <li>Frequency band: 24~24.25GHz</li>
+        <li>Bandwidth: 0.25GHz</li>
+        <li>Modulation: FMCW</li>
+        <li>Power supply: 3.3V</li>
+        <li>Output interface: UART & GPIO</li>
+        <li>UART baudrate: 115200bps (default)</li>
+        <li>Environment temperature: -40~85°C</li>
+        <li>Dimension: 20×20mm</li>
+      </ul>
+    </td>
+    <td style="vertical-align: top;">
+      <img src="https://github.com/user-attachments/assets/2658120c-8f46-4cac-bb5e-2fae506416bd" alt="MMwave S3KM1110 Radar" style="max-width: 200px;">
+      <br><br>
+      <strong>Source:</strong> <a href="https://eckstein-shop.de/WaveShare-Human-Micro-Motion-Detection-mmWave-Sensor?ws_oss_lieferland=DE&gad_source=1&gclid=EAIaIQobChMIra3FvcG_hwMVcQQGAB1GBACPEAQYASABEgIFivD_BwE">https://eckstein-shop.de/WaveShare-Human-Micro-Motion-Detection-mmWave-Sensor</a>
+    </td>
+  </tr>
+</table>
+
+
+
+
+## HMMD mmWave Sensor Pinout Configuration
 | Pin Number | Pin Name                  | Description                                                                               |
 |------------|---------------------------|-------------------------------------------------------------------------------------------|
-| 1          | 3.3V                      | Provides 3.3V for the module.                                                             |
+| 1          | 3.3V                      | Power supply positive, 3.0~3.6V，Typ.3.3V.                                                |
 | 2          | Ground                    | Connected to Ground of system                                                             |
-| 3          | OT1                       | UART TX                                                                                   |
-| 4          | RX                        | UART RX                                                                                   |
-| 5          | OT2                       | Detection result output, output high level when sensing, output low level when not sensing|
+| 3          | Tx                        | UART_Tx                                                                                   |
+| 4          | Rx                        | UART_Rx                                                                                   |
+| 5          | OT2                       | IO, Used for reporting detection status: High output level for presence, low output level for absence.|
 
 
