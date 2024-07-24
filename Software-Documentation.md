@@ -320,10 +320,11 @@ Add the imu and select the `imu_broadcaster/imu` topic.
 After that, the transform for the IMU plugin will be displayed. As soon as Bob (and thus the IMU) is moved, it will also move in RViz.
 
 # PID 
-
+TBD
 ***
 
 # Radar
+TBD
 
 Good examples:
 * [lidarbot](https://github.com/TheNoobInventor/lidarbot/tree/main)
