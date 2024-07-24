@@ -158,7 +158,7 @@ The MPU6050 module integrates a MEMS 3-axis accelerometer and 3-axis gyroscope, 
 </table>
 
 
-### MPU6050 Pinout Configuration
+## MPU6050 Pinout Configuration
 
 | Pin Number | Pin Name                  | Description                                                                 |
 |------------|---------------------------|-----------------------------------------------------------------------------|
@@ -172,7 +172,15 @@ The MPU6050 module integrates a MEMS 3-axis accelerometer and 3-axis gyroscope, 
 | 8          | Interrupt (INT)            | Interrupt pin to indicate that data is available for MCU to read            |
 
 
+# Radar
 
-
+## S3KM1110 Pinout Configuration
+| Pin Number | Pin Name                  | Description                                                                 |
+|------------|---------------------------|-----------------------------------------------------------------------------|
+| 1          | 3.3V                      | Provides 3.3V for the module.                                               |
+| 2          | Ground                    | Connected to Ground of system                                               |
+| 3          | OT1 (UART_TX)             |                         |
+| 4          | RX (UART_RX)              |                         |
+| 5          | OT2                       | Detection result output, output high level when sensing, output low level when not sensing|
 
 
