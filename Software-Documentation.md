@@ -5,35 +5,43 @@ Status: 24.07.2024
 # RQT graph
 ## Drive Selection Mode
 ![rosgraph_Drive_Selection](https://github.com/user-attachments/assets/d6f1fdbe-ec89-42de-bce6-0ca7e1d1e9c3)
-
 * Joy Node:
   * This publishes what buttons and axes are being pressed/moved.
 * Drive Selection Node
-  * This takes the buttons pressed and changes the driving mode accordingly.
-* Teleop Node:
-  * This takes the button presses and axes movements and converts them into command velocities.
+  * This takes the buttons pressed and changes the driving mode accordingly as well as reading when the emergency button is pressed to go back to Drive Selection Mode.
 * Diffbot controller Node:
   * This takes in the command velocities and does the calculations to find out what speed signals need to be sent to each motor.
 * Joint state broadcaster Node
   * This reads all state interfaces (position and velocity) of each wheel.
+* IMU broadcaster Node
+  * This reads all state interfaces of the IMU.
 * Robot State Publisher Node:
   * This takes in the state interfaces and sends this information along with a robot description to the control manager.
 * Control manager Node:
   * This takes in the description of the robot and is able to output the position and velocity information.
 * Transform listener Node:
-  * This transforms the axis according to ros2 control to be reflected in rviz
-* Rplidar Composition Node:
-  * This Node gets the lidar information and publishes it on the /scan topic
+  * This transforms the axis according to ros2 control to be reflected in rviz.
+* EKF filter Node:
+  * This take in the information of the IMU and the encoders and fuses them to get a better estimation of the position of B.ob.
 
 ## Basic Driving Mode
 ![rosgraph_Basic_Driving](https://github.com/user-attachments/assets/19a248fc-81ac-4c78-8ae5-033f7350d554)
+* Teleop Node:
+  * This takes the button presses and axes movements and converts them into command velocities. This also ensures safe driving of B.ob by checking motor speeds before sending certain signals.
 
 ## Assisted Driving Mode
 ![rosgraph_Assisted_Driving](https://github.com/user-attachments/assets/a151c314-9242-460b-af38-168ffa229553)
+* Rplidar Composition Node:
+  * This Node gets the lidar information and publishes it on the /scan topic
+* PID Node:
+  * This is lateral PID controller to maintain the same driving direction.
+* Teleop Node:
+  * In this mode, there is the added functionality of setting the setpoint for the PID controller and sending the signals for maintaining the setpoint angle.
 
 ## SLAM
 ![rosgraph_SLAM](https://github.com/user-attachments/assets/79c3263b-1cc3-4acc-b57f-afd24c301371)
-
+* SLAM toolbox Node:
+  * This takes in the lidar scans and creates a 2D map of the environment.
 
 ***
 
