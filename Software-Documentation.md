@@ -136,6 +136,8 @@ copy and paste the following
 sudo killall pigpiod
 sudo pigpiod
 
+sudo chmod a+rw /dev/i2c-*
+
 source /opt/ros/humble/setup.bash
 
 cd b.ob
