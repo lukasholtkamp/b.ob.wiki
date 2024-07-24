@@ -16,7 +16,14 @@ ros2 launch bob_simulation launch_sim.launch.py
 
 ***
 
-# Creating urdf
+# Creating URDF Files
+
+The Unified Robotics Description Format (URDF) is an XML specification widely used in both academia and industry to model multibody systems such as robotic arms for assembly lines and animatronic robots for theme parks. URDF is particularly popular among users of the Robotics Operating System (ROS).
+
+## How to Create a URDF File for B.Ob
+
+To learn how to create a URDF file for B.Ob, watch the following tutorial video:
+[Creating a rough 3D model of our robot with URDF](https://www.youtube.com/watch?v=BcjHyhV0kIs&list=PLunhqkrRNRhYAffV8JDiFOatQXuU-NnxT&index=3)
 
 ***
 
