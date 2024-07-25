@@ -54,7 +54,8 @@ rviz2
 ``` 
 
 ## Displaying topics
-TBD 
+Here you can find the different things that can be displayed in rviz:
+[http://wiki.ros.org/rviz/DisplayTypes](http://wiki.ros.org/rviz/DisplayTypes)
 
 ***
 
